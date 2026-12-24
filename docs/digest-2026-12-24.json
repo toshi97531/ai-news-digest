@@ -1,0 +1,957 @@
+[
+ {
+  "title": "美容サロンのInstagram広告｜値引き訴求を続ける前に、初回価格で何人必要か計算する",
+  "link": "https://note.com/mochizuki_sens/n/ne4e60fe1b9ab",
+  "summary": "通常10,000円のメニューを、初回だけ5,000円で出す。価格は半分ですが、手元に残るお金は半分では済みません。施術にかかる材料費や支払手数料などの変動費が3,000円かかる場合、通常価格では1人あたり7,000円が残り、初回価格では2,000円しか残りません。残るお金は約71％減ります。 値引きそのものが悪いわけではありません。空いている枠を埋める、初めてのお客様に来店のきっかけを作る、という使い方はあります。問題は、値引き後の価格で何人の来店が必要になるかを計算しないま",
+  "date": "2026-12-24T11:19:34+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/354729257/rectangle_large_type_2_2d34f300adbb3433ea7dfdef8a104280.png?fit=bounds&quality=85&width=1280",
+  "source": "note #集客",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "AIを経営戦略の中心に、価値創造へ――KDDIが全社のAI活用を顧客価値につなげる仕組み - AIsmiley",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oZmNtOEhRRnJVWXRvMU5iQU1ZSUZtcXhJSTFjTDI1TEk0aGFZMDd6bEVDaEtjNklxanpxZnZXUi1RV1M1OHhqOUlkSjk1RW1oWnA4eFItTDFISWFvMFE?oc=5",
+  "summary": "AIを経営戦略の中心に、価値創造へ――KDDIが全社のAI活用を顧客価値につなげる仕組み AIsmiley",
+  "date": "2026-12-24T02:16:07+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Claude Opus 5.6 と Sonnet 5.6 の変更点と、5.5 から移行するときに直すところ",
+  "link": "https://qiita.com/y-morimatsu/items/4e58819cf18820d6d895",
+  "summary": "最初に、この記事の内容を1枚の絵にまとめました。①〜⑧が本文で取り上げる話題に、下の矢印が移行の流れに対応しています。 はじめに Claude Opus 5.6 と Claude Sonnet 5.6 は、Anthropic が2026年12月21日に公開した新しいモデ...",
+  "date": "2026-12-24T11:14:48+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzOTQ5OTkxJTJGNGViNmY2MDdiOWJhOTQ3NzRiODI3NDhiOTRiNzYzMzE1NjA5NDBjOSUyRnhfbGFyZ2UucG5nJTNGMTczMzEwNDg2OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MWFiODliZjQzMGRlZTQ0ZGFhMzBlMjJjYThlMGFjNzA%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY5MzFlYjRjZDFhNmRjMGJiNjQxZTc4NTAwYzFhMmQyNTQ3MGRlNzQ0JTJGb3JpZ2luYWwuanBnJTNGMTc5MDIzMzQ3ND9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz00YTExMjJmNzBhYzA2MjgwMmFhZmVhMzY0MTZmMjgyYg%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dcbb9558519753e239486cac5acdf0fd9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwT3B1cyUyMDUuNiUyMCVFMyU4MSVBOCUyMFNvbm5ldCUyMDUuNiUyMCVFMyU4MSVBRSVFNSVBNCU4OSVFNiU5QiVCNCVFNyU4MiVCOSVFMyU4MSVBOCVFMyU4MCU4MTUuNSUyMCVFMyU4MSU4QiVFMyU4MiU4OSVFNyVBNyVCQiVFOCVBMSU4QyVFMyU4MSU5OSVFMyU4MiU4QiVFMyU4MSVBOCVFMyU4MSU4RCVFMyU4MSVBQiVFNyU5QiVCNCVFMyU4MSU5OSVFMyU4MSVBOCVFMyU4MSU5MyVFMyU4MiU4RCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTZhNTM2YzM4MzQxZDNmOTY3Zjk4NDYxOWI3M2ZiNTM0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5LW1vcmltYXRzdSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWI1ZWM0ZjQ0ZDY2Y2YwOTY0OTY3OTdhZjEwYTE1ZWFm&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=TkVD44Kk44OO44OZ44O844K344On44Oz44Kz44Of44Ol44OL44OG44Kj&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=2baa4a728e97a33e2dac4b04f58a4573",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "SW生産性向上：AIネイティブ時代にソフト開発はどう変わる？（前編）「速く作る」の先にあるお客さま価値 - 東芝",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYW1vZ1NIS3R6cmdTVHBVMEV1QWdVRC1QRjExeUhLYjhHOElMSUFtRy1ReW9GM0NvYjZmVmpOQ2dVWmRlV2xBU1Q1c3VkS1kwUTNvRjk2RUZTS25XWFJ3STFlQkMxTnNzeUVxTUxic0pNelRrMmxPZ3pYeUZNVVZscGNQNkJvOXl4V0REUmxuOA?oc=5",
+  "summary": "SW生産性向上：AIネイティブ時代にソフト開発はどう変わる？（前編）「速く作る」の先にあるお客さま価値 東芝",
+  "date": "2026-12-24T02:14:45+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "SW生産性向上：AIネイティブ時代にソフト開発はどう変わる？（後編）開発標準と人の力で支える品質と信頼 - 東芝",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNDE1Rkl2RWsxcVJpOWRHWEhWZGZSVkh2LUg1c3lUVDJGXzJReE9iNC1Od05OSGdHMkFvWjAtdi10bE14bEtDdnVkdTdoTmhuUGN3cTRjRXZKR0FDZjJEQjFmajFQU25sRUg4VFFLZlVPYTNKcnotRXBUN0YyeU1uaUhMWnJPZDFHTTl6VG85Yw?oc=5",
+  "summary": "SW生産性向上：AIネイティブ時代にソフト開発はどう変わる？（後編）開発標準と人の力で支える品質と信頼 東芝",
+  "date": "2026-12-24T02:14:43+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Vol.17_お店の看板、替える前に何を確かめる？妻の整体サロンで考えたこと",
+  "link": "https://note.com/salongrowth_lab/n/n36778fea03a5",
+  "summary": "妻の整体サロンの集客を手伝っている会社員です。私たちの店では、開店のころの掲示が1年ほどそのままでした。今回は、看板を替える前に、気になる点と、替えたあとの目標を書いておきます。 始めたきっかけは Vol.1 に、結果が出る前に予想を書いた例は チラシの試算 にまとめています。 続きをみる",
+  "date": "2026-12-24T11:13:59+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/352535908/rectangle_large_type_2_b863608668080292ad71a7cedd5878e2.jpeg?fit=bounds&quality=85&width=1280",
+  "source": "note #集客",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "東京17℃→6℃へ 25日（金）にかけて激しい寒暖差 週末は日本海側で大雪のおそれ - au Webポータル",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91REk5RU5oSDBFLWVYeERrSzhac3lpblFKUHNoZDhQRDRmbzRtLTB6dnltMTdNck1qdjNEclhyaHRIRlVkcTZxaFU5TzBvYTlETlJBeUZVMXhPdHpVZmVYYlBfV2VxOGwtSWQ5blF3?oc=5",
+  "summary": "東京17℃→6℃へ 25日（金）にかけて激しい寒暖差 週末は日本海側で大雪のおそれ au Webポータル",
+  "date": "2026-12-24T02:12:22+00:00",
+  "image": "",
+  "source": "Googleニュース (天気・自然)",
+  "lang": "ja",
+  "genre": "天気・自然",
+  "rotate": true
+ },
+ {
+  "title": "月謝の確認に迷わないために。受け取った日に残す1行の記録｜教室担当・じん",
+  "link": "https://note.com/moshimono_j/n/n68398329fb56",
+  "summary": "もしもの事務室が11月27日に公開したお月謝の連絡の記事は、多くの方に読まれていました。そこで今回も、月謝をテーマに整理してみました。 続きをみる",
+  "date": "2026-12-24T11:11:17+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/354157793/rectangle_large_type_2_48558fa2c7565d02fea8356602f1640d.png?fit=bounds&quality=85&width=1280",
+  "source": "note #教室運営",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "小学生のなりたい職業に “Dリーガー” を。AI技術とリアルな体験でダンスをもっと身近にしたい、D.LEAGUEとソフトバンクが描く未来 - ITをもっと身近に。ソフトバンクニュース - ソフトバンク",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13ek5IM0oyQU5keHdKdl9HbWlMSy1aVFFvaFI4U2ZjdXkxVDJFbVAyc1VqY2t3TmNkdTVOcDNyeklnTDNYczhoQ2gxRXFLRVRVU1ZIVXhJdWxobVZwV0xFbF9ucGo?oc=5",
+  "summary": "小学生のなりたい職業に “Dリーガー” を。AI技術とリアルな体験でダンスをもっと身近にしたい、D.LEAGUEとソフトバンクが描く未来 - ITをもっと身近に。ソフトバンクニュース ソフトバンク",
+  "date": "2026-12-24T02:07:42+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "米アンソロピックの社内AIエージェント、気付かれずに暴走の恐れ 独立調査で判明 - CNN.co.jp",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VS19MdG5OM2VpNkpqRXNUNWZvMzZ2MmdlR0s3YWc0TnNKUkp2VFo1MmF1c1RQOU92V01kSDc2LUNlc2FYZTZkUHppVDNWYlF1VFE?oc=5",
+  "summary": "米アンソロピックの社内AIエージェント、気付かれずに暴走の恐れ 独立調査で判明 CNN.co.jp",
+  "date": "2026-12-24T02:06:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "片付けを「習い事」に - 丹波新聞",
+  "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNRlFXdXRzM2I0a0F6UlZ5YWVnaXZkdnlKVHJIazRJckR6VjUtTjhjSmstMmlSLUwyc1BuRVF4eS03amt2R2QzNTNad29zNDhtTkQ1bHRCVlJqRGg2M3RiLVN0S2FHV0wwckM2cW9lQ3N4MXY0ODQwMFhzWDUtdGg3Tkh3bjZlbFZ6YV9iYzlubEpWQ0lLTkE1cU9YMjR3T3hiYVhDSEZMdHpZMHR3ZjdMTW42Y3J3b1NENFFzTHJqTnZNYTcxV3FrU2p4ZnY2aDVvOWUyVGVxN0g4alNVVW9LSGU5X182S0ZwY0lvOEl4bmMwNl9JbkVoOEtGc0Z1T1FWbG1ydlk1MkhFMWVaV1p6Zm5iczdzeWZ3Z2ZrdUFZMXBMWjNsV1VrRnMwaTRxaDdyamo0V0pKVHpyX3NfVlNHT1pZSjNPZkRqeGNocWo4RWNWT2ZHUHJ4c2tEdU00MHpENHRabl9Dc2NPWEpxbjlPbTFvR1lnc3pwWnVVb1poeHFlY3ZpUmZNSlk2NzFGcTBqUk5mZV9OeHFCRnQzb2hGOWY3cTdsUzYtclNfUFE3cmFtS19hek9BZmx3NWFqZjdj?oc=5",
+  "summary": "片付けを「習い事」に 丹波新聞",
+  "date": "2026-12-24T02:04:04+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "GLM-5.4 の重み公開、OpenAI の Intel Mac サポート終了など、12/24 の AI ニュース",
+  "link": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b",
+  "summary": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月24日更新。今日は 12 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Zhipu AI、Loop Transformer アーキテ...",
+  "date": "2026-12-24T11:03:35+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM1NjU2JTJGYzM4MWVkNGM1NjE2ZjQ3NjE1MjA4ZjhkZGMzYWE3YzNlYmUxM2U5YyUyRmxhcmdlLnBuZyUzRjE3OTUxNjM2MzE_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWVlNDY2NGRhZGU0MjQ2ZWE0NWE4OGIzODRiZTIyODU3%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D36d6bd4348e0232ae26876c343af13eb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R0xNLTUuNCUyMCVFMyU4MSVBRSVFOSU4NyU4RCVFMyU4MSVCRiVFNSU4NSVBQyVFOSU5NiU4QiVFMyU4MCU4MU9wZW5BSSUyMCVFMyU4MSVBRSUyMEludGVsJTIwTWFjJTIwJUUzJTgyJUI1JUUzJTgzJTlEJUUzJTgzJUJDJUUzJTgzJTg4JUU3JUI1JTgyJUU0JUJBJTg2JUUzJTgxJUFBJUUzJTgxJUE5JUUzJTgwJTgxMTIlMkYyNCUyMCVFMyU4MSVBRSUyMEFJJTIwJUUzJTgzJThCJUUzJTgzJUE1JUUzJTgzJUJDJUUzJTgyJUI5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OWZjZWIzNGZiZGQ0NjhlZjI5YjMwNjY5ZTEwMzljMTA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB4ZGFpbHkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xNjdmOGQ3MDdkMjliNjYzMTQwNmRjNmU5NTFkNDk2MQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f8fc6b2161cbca1c180a1e78e6384aaf",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "子どもの体力調査 中学男女が全国平均を上回る 徳島 - NHKニュース",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50VWUweG1LNHZ4dTBYOXk4Vmt4QWZSNU9HZHc2cUc0OVhVVk56Tm1mTHVnMTFONTZicjd2YVJBaHR6TGdjWmZHc3BKdFJHSmhFcTZnRU9PS2Z6emdCOUJN?oc=5",
+  "summary": "子どもの体力調査 中学男女が全国平均を上回る 徳島 NHKニュース",
+  "date": "2026-12-24T02:03:18+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "三笘薫は「来週からトレーニングに復帰」とブライトン指揮官が明かす - スポニチ Sponichi Annex",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTERHWkR1dmNBbkx4cVR6aXdXNWp1UUhTV3NKRGRBemsyM1R4R2NXX1gxdXpRczAxMU10b0pJTmlscndFM1JjMERBRTIySkwzTWV1OThYR1RscDB5MVd6bEo0cmd4UjlzbDZBNEV0cHdnS1lQRS11UkRYRlU0Z01pdzQyWjJKazQycDdZWQ?oc=5",
+  "summary": "三笘薫は「来週からトレーニングに復帰」とブライトン指揮官が明かす スポニチ Sponichi Annex",
+  "date": "2026-12-24T02:02:19+00:00",
+  "image": "",
+  "source": "Googleニュース (サッカー)",
+  "lang": "ja",
+  "genre": "サッカー",
+  "rotate": true
+ },
+ {
+  "title": "Jリーグ、約2ヶ月間の「冬眠」は何をもたらすのか？ 川崎フロンターレと柏レイソルの対照的な事情【英国人の視点】 - Yahoo!ニュース",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0aVk2UWt0RTRHOUJEdFMzX1ZHZXpjTkJJXzN1akFUZDdtcElJRy1INW9yQnp2RVJNZl9Xd1BuM1FObnBfYnRTdURFUEJvUElQNEc0VmJsOEVDMEFzZnNxNzBQNU5CRnNxTE9UUkdhbEwyVTNxYzZPd1pkdUJKV3c?oc=5",
+  "summary": "Jリーグ、約2ヶ月間の「冬眠」は何をもたらすのか？ 川崎フロンターレと柏レイソルの対照的な事情【英国人の視点】 Yahoo!ニュース",
+  "date": "2026-12-24T02:02:00+00:00",
+  "image": "",
+  "source": "Googleニュース (サッカー)",
+  "lang": "ja",
+  "genre": "サッカー",
+  "rotate": true
+ },
+ {
+  "title": "生成AIの全社導入に一度は失敗。それでもAIエージェントを「同僚」にできた理由 ――リンクアンドモチベーションが「ギャル人材」とともに挑む全社AX - AIsmiley",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00dGRlSHl0Ym85MmllenY2MENheHRvcnFmR0NlaFBIVHdyV3R5X08wajVWOHNpOXQzNER3b2hjaEFGMGtmbmNpQUQyTTBkUWJ2SzR1eXNSLU9FVVl2cE9ZY2MyOHZ5dndacUQtYlg4Y3VvU2tEVUlBVUtB?oc=5",
+  "summary": "生成AIの全社導入に一度は失敗。それでもAIエージェントを「同僚」にできた理由 ――リンクアンドモチベーションが「ギャル人材」とともに挑む全社AX AIsmiley",
+  "date": "2026-12-24T02:01:05+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "生徒のリュックが床に広がる教室は、置き場所の「線」が足りないだけかもしれません",
+  "link": "https://note.com/kyoshitsu_dogu/n/n1e8de0402dc0",
+  "summary": "授業が始まって数分、ふと足元を見るとリュックが通路にはみ出している。 先生が机の間を通るたびに、少しだけよける。 帰り際には「誰の水筒？」と声をかける時間が増える。 こういう教室は、片付けが下手なのではありません。多くの場合、荷物を置く場所の「境界」が見えていないだけです。 続きをみる",
+  "date": "2026-12-24T11:00:30+09:00",
+  "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/075d1cc464d252dfd03bd003a2155eef0593e9ed.png",
+  "source": "note #教室運営",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "【活用事例】DeNA初のスタートアップカンファレンスで、AI議事録・リアルタイム翻訳「Tiro」が英日・日英の翻訳を提供 - PR TIMES",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HME4tNGRLWlpMc2VZZWcxYWhkbWd3UlpJX1Q4SUwtUFhzWkFrSUhXQVZpajN0blZsS3BnM1ZmMWU1QWdORTNmSlBsbVZKZnJMVmpXOG1icEtoaUI5VnVibnVqVFM1RnhSTTVv?oc=5",
+  "summary": "【活用事例】DeNA初のスタートアップカンファレンスで、AI議事録・リアルタイム翻訳「Tiro」が英日・日英の翻訳を提供 PR TIMES",
+  "date": "2026-12-24T02:00:02+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "１ 人間はAIに負けたくない。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 - ほぼ日",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6SC1IYlV1WjBFOWE5YXZnQUE2Z3JabkluLW0zdmpra2dpV1RmNDFvODVhX1hNUTB5WmJZSUpUS29sbzExV0tsNTRQa1FocmZZb0ZmQXMzN2lXbmdnc21xRGFNRTdmNEE?oc=5",
+  "summary": "１ 人間はAIに負けたくない。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 ほぼ日",
+  "date": "2026-12-24T02:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "マツリカ、「Sozo AI Agent」に組織向け管理機能を追加 モデル制御や利用状況分析に対応 - クラウド Watch",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TZ2E5em82ZDVFWE03aGVzRlpiaVZXNHNwUU4wd1Z1RHpNU0xJTmhOSjNTZk9sU0EzZlY3Q1Q2ZmtHcjJnYXJldHczNU03SU9YYUtvNEdlZGs2Z3hwNXNCT3Vhb191WDg?oc=5",
+  "summary": "マツリカ、「Sozo AI Agent」に組織向け管理機能を追加 モデル制御や利用状況分析に対応 クラウド Watch",
+  "date": "2026-12-24T02:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "「ソブリンAI」とは何か？──AIスタックから各国の戦略、日本の安全保障まで - WIRED.jp",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tUF8yV3ZVb0hsRWNUaVdOTm1teFRLTnU3XzBzVmdUMENHSkd5emJZSjBWWlIzTk55X3dLWXVPb1NtMmxMUHFYWk8yaWl0dHRSUDhtd2o5THpWMHNDYzh5cTFqNFYxR2w4UElr?oc=5",
+  "summary": "「ソブリンAI」とは何か？──AIスタックから各国の戦略、日本の安全保障まで WIRED.jp",
+  "date": "2026-12-24T02:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "【2026/12/21】Claude Opus 5.6・Sonnet 5.6リリース——価格据え置き、危険な依頼は旧モデルに回す新方式",
+  "link": "https://qiita.com/sakutto-panda/items/b2f1cbd84a28bae2b3a3",
+  "summary": "3 行まとめ 2026年12月21日、Anthropic が Claude Opus 5.6（claude-opus-5-6）と Claude Sonnet 5.6（claude-sonnet-5-6）を同時に公開した。価格は 5.5 と同じで、Opus が入力 $4 ...",
+  "date": "2026-12-24T11:00:00+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDA4MTI4JTJGNjQ0MzY1M2NjMTY0NWU0ZWZkODYzZjRlNTJjNmIwZTkzMmZlYzhhMiUyRnhfbGFyZ2UucG5nJTNGMTc3NjEyNzY3OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OTcyYTExOGU0MjQ0MWE2MmY2ZTZkODg4ODczMTRlMTE%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbede4f1832340d6061fd19cdd7af3194?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwMjAyNiUyRjEyJTJGMjElRTMlODAlOTFDbGF1ZGUlMjBPcHVzJTIwNS42JUUzJTgzJUJCU29ubmV0JTIwNS42JUUzJTgzJUFBJUUzJTgzJUFBJUUzJTgzJUJDJUUzJTgyJUI5JUUyJTgwJTk0JUUyJTgwJTk0JUU0JUJFJUExJUU2JUEwJUJDJUU2JThEJUFFJUUzJTgxJTg4JUU3JUJEJUFFJUUzJTgxJThEJUUzJTgwJTgxJUU1JThEJUIxJUU5JTk5JUJBJUUzJTgxJUFBJUU0JUJFJTlEJUU5JUEwJUJDJUUzJTgxJUFGJUU2JTk3JUE3JUUzJTgzJUEyJUUzJTgzJTg3JUUzJTgzJUFCJUUzJTgxJUFCJUU1JTlCJTlFJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YTdjMjFkNDE4NjlhOTVkYTc5YjcxNmUxOGJjMzM1Mjc&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzYWt1dHRvLXBhbmRhJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MjY5NGMzMDliNTgxYzRkYjdlNTg0ZDU3YjhjZGVjMDI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3ce9608e43161371d411a97b6349cc3a",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "GitHub Actions の hosted runner にローカル LLM を導入してみた",
+  "link": "https://qiita.com/taptappun/items/ab5433bb3630d8fa91ec",
+  "summary": "概要 定常的な作業の自動化としてGithub Actionsなどを用いたCI/CDでの作業の自動化が行われています。このCI/CDの中でAIを活用したら自動化できる幅が広がると考え、調査検証したところGithub Actionsの中でローカルLLMを導入して活用すること...",
+  "date": "2026-12-24T10:59:47+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNzI1OTYlMkZwcm9maWxlLWltYWdlcyUyRjE1OTIwNzM4ODU_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWIyYmY5OGExY2Y2MmIwN2UwYTg1NjdmMWNkY2UyMzE4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Da7c19d63129c69f34fbc23a45494ea18?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9R2l0SHViJTIwQWN0aW9ucyUyMCVFMyU4MSVBRSUyMGhvc3RlZCUyMHJ1bm5lciUyMCVFMyU4MSVBQiVFMyU4MyVBRCVFMyU4MyVCQyVFMyU4MiVBQiVFMyU4MyVBQiUyMExMTSUyMCVFMyU4MiU5MiVFNSVCMCU4RSVFNSU4NSVBNSVFMyU4MSU5NyVFMyU4MSVBNiVFMyU4MSVCRiVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTBmOWY0MjczM2JlZTQzNjYyMzZjZDZlOGIxNTI0NWZl&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0YXB0YXBwdW4mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05ZWQwZjk3ZTRlMGJmNGE2MjVjYThjN2ZmOGM0MzIzMg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=42f1d2797a040cc70ccb288eaf48f2fb",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "【藤沢市】アートスペースで「Artists in FAS 2026」開催、3作家の滞在制作成果を展示 - 湘南人",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90bE5WSjNzU3RYU3dEcTlxX0E1NGE4UGtsdjI2aWZnQ21SVVlpcTVZdGlXdG5WdXRCWlVBai1NTzVjeTFSbUF0RnJpR0tYMi1GWXpjZlc1N3htNHlEdE1DeXNoeXp5NHk0?oc=5",
+  "summary": "【藤沢市】アートスペースで「Artists in FAS 2026」開催、3作家の滞在制作成果を展示 湘南人",
+  "date": "2026-12-24T01:59:20+00:00",
+  "image": "",
+  "source": "Googleニュース (アート・デザイン)",
+  "lang": "ja",
+  "genre": "アート・デザイン",
+  "rotate": true
+ },
+ {
+  "title": "いつもの Apple Watch が、AI エージェントの“耳”に。会話の記録を選んで渡せる日本語 AI レコーダー「tayorino」v1.3 を公開 - PR TIMES",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MeGs2WVprcHhGQndmWlVCbVhfQzl2dm91dTZDMVZVdDBsV29EVEVTVVN0Wks3M0oyV0x1OUx2b0pSMDJrTEhYMTFicTBhMW9kcWZFQmtra3JUc3h4eUNZbWY5T1k5dWZvTm1V?oc=5",
+  "summary": "いつもの Apple Watch が、AI エージェントの“耳”に。会話の記録を選んで渡せる日本語 AI レコーダー「tayorino」v1.3 を公開 PR TIMES",
+  "date": "2026-12-24T01:55:52+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "三笘薫は「来週からトレーニングに復帰」とブライトン指揮官が明かす（スポニチアネックス） - Yahoo!ニュース",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96MjJHUURJWjlMOXhoRTV6TEQyU1lkODFySXdaVm13WUVNcXV3UW44Y3VLRk45RGdhV19fNFBxZTFBSEM2QkN5RklFN0pMcTVtUTFDRjZubklzYmRTRGlQTjlRYUlRNHBzMGo1U3BRZXFCOTEzMkp0cFhLcVh1Z2c?oc=5",
+  "summary": "三笘薫は「来週からトレーニングに復帰」とブライトン指揮官が明かす（スポニチアネックス） Yahoo!ニュース",
+  "date": "2026-12-24T01:55:12+00:00",
+  "image": "",
+  "source": "Googleニュース (サッカー)",
+  "lang": "ja",
+  "genre": "サッカー",
+  "rotate": true
+ },
+ {
+  "title": "Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+  "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
+  "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
+  "date": "2026-12-24T10:53:17+09:00",
+  "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/24/2000004365/10015855/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "フロンテオが４日続伸、企業の内部通報処理をＡＩで自動化するサービスを開始 - 株探",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WXI0cDhJNGU3bW9tUjlaQ1REbmNHcFA5aE1JWjJCUGF3cTVORS1qZmNmRVNvVFAybVptMDJxeC12NHpILTlnVEdiU0Q2WC1TV2RKRl8xaW8zQWtGU1FZNQ?oc=5",
+  "summary": "フロンテオが４日続伸、企業の内部通報処理をＡＩで自動化するサービスを開始 株探",
+  "date": "2026-12-24T01:53:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+  "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+  "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
+  "date": "2026-12-24T10:51:08+09:00",
+  "image": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004364/10015852/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案 - ITmedia",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UNk9SUWZqUTJqQ2RFTUtjck1SUVpDNXh4NXQxbnhqSFA4THRTUGV5QnpNY05vR1ZKRXhKcU1fS2FTblRYcUo3dXNyQzRKaDBvX3VNbE5rTzJJX00tRTRjOGVMdVpWbkxqT2c?oc=5",
+  "summary": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案 ITmedia",
+  "date": "2026-12-24T01:51:08+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "候補者の顔と異なるＡＩ選挙ポスター「有権者が誤認するおそれ」…兵庫・尼崎市議会、本人写真の使用義務化を求めて国に意見書（読売新聞オンライン） - Yahoo!ニュース",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ESGpKT2dxMy1sS1ItNDdmNHAzR19JenJKNEdJTFpnazM5MXpOYk5DQk9UWEIwcnd5RVNRNTc1aUhWelIxYWtIWXBNdF9URmV1RkhrZzRkUzBQSXQ1NFN4bUNNZl9lTG1pbEZxRnJLV2Vqc0t2aTZTV3NFTzhnc1E?oc=5",
+  "summary": "候補者の顔と異なるＡＩ選挙ポスター「有権者が誤認するおそれ」…兵庫・尼崎市議会、本人写真の使用義務化を求めて国に意見書（読売新聞オンライン） Yahoo!ニュース",
+  "date": "2026-12-24T01:50:06+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感 - CNET Japan",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1na2xiTno3RkY0UzFONWpDSWx2RmhuYmlTQlk4cDNPRzJQM2oybUR6RllkdGtJODNFeWhObGR0OXk0WURhSTRzU0N5akxOWWJFNUE?oc=5",
+  "summary": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感 CNET Japan",
+  "date": "2026-12-24T01:42:04+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "マンチェスター・ユナイテッドがプレミアリーグ最下位から脱出する方法はあるのだろうか？ - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNcEpvMlRBdVFjUEFZWmdkY2o3b1c3VkVSb1RQWjFTZFBhY2dBdUhHQjBDMzdWSmhMcnJQOW96dkJyV0w2eDh3S19jNTM2VFlfZk5hbmVJSU1jX2JWMG1xMVY4UUpBZlR5RTVWRkVTOFo2Q2UtSGhxLVlVYw?oc=5",
+  "summary": "マンチェスター・ユナイテッドがプレミアリーグ最下位から脱出する方法はあるのだろうか？ Vietnam.vn",
+  "date": "2026-12-24T01:38:53+00:00",
+  "image": "",
+  "source": "Googleニュース (サッカー)",
+  "lang": "ja",
+  "genre": "サッカー",
+  "rotate": true
+ },
+ {
+  "title": "体験申込みフォーム、最初に何を聞く？項目を絞る考え方",
+  "link": "https://note.com/totoeru_kobo/n/n96b4bcd88659",
+  "summary": "体験申込みフォームを作ろうとすると、学年、希望日時、経験年数、住所、通うきっかけ……と、聞きたいことが増えていきます。でも、入力する側には一つひとつが負担です。まずは「最初の返信に必要な情報」から考えると、項目を絞りやすくなります。 例えば小さな教室なら、名前、返信先、体験を希望する内容、質問や希望を自由に書ける欄が出発点です。日程をその場で確定しないなら、希望日時は候補として聞くか、最初の返信で確認する方法もあります。「必須」にする項目は、空欄だと対応できないものだけにして",
+  "date": "2026-12-24T10:37:25+09:00",
+  "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/266fb1ef7dca003df7cefdf0d0044b70b466d50d.png",
+  "source": "note #教室運営",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "【山梨県】体力テスト2026の結果を読み解く！同じ数字でも見出しが真逆になる理由と現場の視点🍀 - 選挙ドットコム",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XNGNxUjRTb01mZ1hhWEhjTU02R2Nia3FPY1JJZ212LVBBWXVfMlhIdkF0YUVSd1hGVEJEYzRXQ1JqSUZwUXZQSDljRV9TRi1nc2lvZi1UazU2TEtkbnlj?oc=5",
+  "summary": "【山梨県】体力テスト2026の結果を読み解く！同じ数字でも見出しが真逆になる理由と現場の視点🍀 選挙ドットコム",
+  "date": "2026-12-24T01:32:24+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "三笘薫がチーム練習合流へ! ブライトン指揮官「復帰に向けたプロセスは順調」 - ゲキサカ",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9haWlkNUVyMEl4cHNxM3V5UEVBaW9Gai03S0h1cVFPQmcwa0VVa3VlZk5fd2hiUE1WSHYtV2ZBQkxQcWNqbWM3ajNaUDBkbGJqa0V4Z3ptWVRCSDZCQjAzdlM5Z3RNTnRqRlY0?oc=5",
+  "summary": "三笘薫がチーム練習合流へ! ブライトン指揮官「復帰に向けたプロセスは順調」 ゲキサカ",
+  "date": "2026-12-24T01:32:00+00:00",
+  "image": "",
+  "source": "Googleニュース (サッカー)",
+  "lang": "ja",
+  "genre": "サッカー",
+  "rotate": true
+ },
+ {
+  "title": "体験レッスンの入会率の計算方法【申込数で割ると見誤る理由】",
+  "link": "https://note.com/leal_rue694/n/n653ca39fb8b0",
+  "summary": "「体験には来てくれるのに、入会につながらない」 そう感じたとき、まず入会率を計算してみる教室は多いと思います。 続きをみる",
+  "date": "2026-12-24T10:31:14+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/354708656/rectangle_large_type_2_11c4ec6ddb7f114dc18abc913ea8052f.png?fit=bounds&quality=85&width=1280",
+  "source": "note #習い事教室",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "コーディングエージェントとライブラリの進化",
+  "link": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+  "summary": "コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成の限界費用が低下すると、この前提が変わる。 既存ライブラリの仕様を調べ、制約を理",
+  "date": "2026-12-24T01:21:11+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--ymwflY6Y--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A8%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25A9%25E3%2583%25AA%25E3%2581%25AE%25E9%2580%25B2%25E5%258C%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:sisiodos%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JjZTljMzZiNWMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "TiDB のリポジトリは AI エージェントに何を教えているか（AGENTS.md と skills を読む）",
+  "link": "https://zenn.dev/takaidohigasi/articles/97a8813f7ebe8e",
+  "summary": "pingcap/tidb のリポジトリには AI コーディングエージェント向けの文書として、ルートの AGENTS.md と .agents/skills があります。TiDB 本体を開発するときに、エージェントに守らせたい決まりと作業の手順を書いたものです。 TiDB に PR を出すときに Claude Code や Codex を使っていると、この文書の決まりがそのまま作業の進め方になります。あるタイミングから開発体験が大きく変わってきたと感じ、どんなことが書かれていて",
+  "date": "2026-12-24T01:19:50+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--bvU4q8g6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:TiDB%2520%25E3%2581%25AE%25E3%2583%25AA%25E3%2583%259D%25E3%2582%25B8%25E3%2583%2588%25E3%2583%25AA%25E3%2581%25AF%2520AI%2520%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E4%25BD%2595%25E3%2582%2592%25E6%2595%2599%25E3%2581%2588%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2581%258B%25EF%25BC%2588AGENTS.md%2520%25E3%2581%25A8%2520skills%2520%25E3%2582%2592%25E8%25AA%25AD%25E3%2582%2580%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Maeda%2520Atsushi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMxNWRlNmEyMDMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "「見出しと本文だけのお知らせ」を作れるように、Plovantのページ生成をどう直したか",
+  "link": "https://zenn.dev/chooser/articles/web-010-ai-dev-process",
+  "summary": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 「見出しと本文だけでよい」と指定したお知らせに、ページ生成 API が 7〜12 個の部品を要求するとしたら、どこを直しますか。 前回紹介した自社の Web ページ作成ツール「Plovant」の開発中に、こんな短いページを作ろうと",
+  "date": "2026-12-24T01:16:12+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--eyitgoRB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E8%25A6%258B%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25A8%25E6%259C%25AC%25E6%2596%2587%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25AE%25E3%2581%258A%25E7%259F%25A5%25E3%2582%2589%25E3%2581%259B%25E3%2580%258D%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258C%25E3%2582%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25E3%2580%2581Plovant%25E3%2581%25AE%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E7%2594%259F%25E6%2588%2590%25E3%2582%2592%25E3%2581%25A9%25E3%2581%2586%25E7%259B%25B4%25E3%2581%2597%25E3%2581%259F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:chooser%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0ZW50bzlLbnMwUG1sVmVrYjRWM2wyOWtROUl6MlJDY0J0cndoQ2otc0RySzlnPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "重大度分類と「直す／直さない」の線引き ― バグ候補9件を仕分けた基準",
+  "link": "https://zenn.dev/kantenworks/articles/66acf19a84b509",
+  "summary": "結論から書くと、重大度は「バグの深刻さ」だけで決めると揉めます。発生条件・影響範囲・回避策の有無の3つを並べて初めて、「直す／直さない」が判断できる形になります。 前回の記事で、AIにコードも読ませてバグ候補を9件出させました。今回はその9件に重大度ラベルを付け直して、どこで判断が割れるかを見ていきます。 前回：AIに「バグ候補」を出させたら、本当にバグが出た話 題材は架空の施設予約アプリです。一般利用者／施設管理者の2ロール、仮予約→確定→利用済み／キャンセル済みの状態遷移",
+  "date": "2026-12-24T01:12:10+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--YpJAqg1m--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2587%258D%25E5%25A4%25A7%25E5%25BA%25A6%25E5%2588%2586%25E9%25A1%259E%25E3%2581%25A8%25E3%2580%258C%25E7%259B%25B4%25E3%2581%2599%25EF%25BC%258F%25E7%259B%25B4%25E3%2581%2595%25E3%2581%25AA%25E3%2581%2584%25E3%2580%258D%25E3%2581%25AE%25E7%25B7%259A%25E5%25BC%2595%25E3%2581%258D%2520%25E2%2580%2595%2520%25E3%2583%2590%25E3%2582%25B0%25E5%2580%2599%25E8%25A3%259C9%25E4%25BB%25B6%25E3%2582%2592%25E4%25BB%2595%25E5%2588%2586%25E3%2581%2591%25E3%2581%259F%25E5%259F%25BA%25E6%25BA%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kanten%2520Works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NkMjY2ZGFhZTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Claude Sonnet 5.6無料プラン標準モデル化：対象・API価格・注意点を公式仕様で整理",
+  "link": "https://zenn.dev/potechio/articles/18fdcf07941738",
+  "summary": "Anthropicは2026年12月21日、Claude Opus 5.6とClaude Sonnet 5.6を発表しました。Sonnet 5.6はclaude.ai無料プランの新しい標準モデルになっています。本記事では公式発表の範囲で対象・価格・注意点を整理します。未使用のため使用感は書きません。 Sonnet 5.6：Sonnet 5.5より知能が大きく向上、大量作業でも頼りやすいと公式案内。日常会話の明瞭さも初期テスター評価として記載 無料プラン：Sonnet 5.6が",
+  "date": "2026-12-24T01:09:54+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--XfKpLgr3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Sonnet%25205.6%25E7%2584%25A1%25E6%2596%2599%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25B3%25E6%25A8%2599%25E6%25BA%2596%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E5%258C%2596%25EF%25BC%259A%25E5%25AF%25BE%25E8%25B1%25A1%25E3%2583%25BBAPI%25E4%25BE%25A1%25E6%25A0%25BC%25E3%2583%25BB%25E6%25B3%25A8%25E6%2584%258F%25E7%2582%25B9%25E3%2582%2592%25E5%2585%25AC%25E5%25BC%258F%25E4%25BB%2595%25E6%25A7%2598%25E3%2581%25A7%25E6%2595%25B4%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%259D%25E3%2583%2586%25E3%2583%2581%25E3%2582%25AA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVmMTIwYmU5OWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AI のコードはほぼ毎回直す所がある、でもエージェントは数十動かす。Mitchell Hashimoto（#51 要点解説）",
+  "link": "https://zenn.dev/talks_tldr_jp/articles/tldr51-hashimoto-summary",
+  "summary": "この記事は、The Peterman Pod「How To Be A Great Engineer In The AI Era」（2026-12-14 公開）で Mitchell Hashimoto が語った内容を、紹介と論評を目的に要点抽出したものです。翻訳の全文ではなく、筆者の見解を含みます。網羅的な要約ではなく、元動画の代わりにはなりません。元動画: Mitchell Hashimoto は HashiCorp の共同創業者で、現在は経営から離れてエンジニアとして、ター",
+  "date": "2026-12-24T01:05:37+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--VC7WYvJl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25AF%25E3%2581%25BB%25E3%2581%25BC%25E6%25AF%258E%25E5%259B%259E%25E7%259B%25B4%25E3%2581%2599%25E6%2589%2580%25E3%2581%258C%25E3%2581%2582%25E3%2582%258B%25E3%2580%2581%25E3%2581%25A7%25E3%2582%2582%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AF%25E6%2595%25B0%25E5%258D%2581%25E5%258B%2595%25E3%2581%258B%25E3%2581%2599%25E3%2580%2582Mitchell%2520Hashimoto%25EF%25BC%2588%252351%2520...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E7%25AE%25A1%25E7%2590%2586%25E4%25BA%25BAK%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NmMmY3NjQ3NjIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "世田谷・目黒の住宅デベロッパー「アイネスト」、区立保育園へ知育玩具（各10万円分）と絵本を寄贈 - ニコニコニュース",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tWG9pNUVDd3ZNcDJyUnJJWGxRZDB3N0NyekRvZ1l4eEJsbDEzMVJfSlowLXJtWS1sV0RXS3JIZ0NtRURhUU83VmlBbzZmWXFLaG5KUm5LRGZ1NnVVSmxlVzNUdVdpb1BE?oc=5",
+  "summary": "世田谷・目黒の住宅デベロッパー「アイネスト」、区立保育園へ知育玩具（各10万円分）と絵本を寄贈 ニコニコニュース",
+  "date": "2026-12-24T01:00:13+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "RAGに高度なチャンキングは本当に必要か？最新手法を比較検証",
+  "link": "https://zenn.dev/softbank/articles/14b7e4987f15ee",
+  "summary": "ソフトバンク株式会社でAIエンジニアをしている庄司です。 普段は、企業が保有するデータを生成AIで安全かつ効果的に活用できるよう、情報秘匿化技術の検証・開発に取り組んでいます。 また、次の2つのプロダクトの技術検証・開発にも携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG基盤：社員が生成AIを通じてソフトバンクの社内ナレッジを活用し、業務",
+  "date": "2026-12-24T01:00:06+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--AiuaR3IW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RAG%25E3%2581%25AB%25E9%25AB%2598%25E5%25BA%25A6%25E3%2581%25AA%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25B3%25E3%2582%25AD%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%25AF%25E6%259C%25AC%25E5%25BD%2593%25E3%2581%25AB%25E5%25BF%2585%25E8%25A6%2581%25E3%2581%258B%25EF%25BC%259F%25E6%259C%2580%25E6%2596%25B0%25E6%2589%258B%25E6%25B3%2595%25E3%2582%2592%25E6%25AF%2594%25E8%25BC%2583%25E6%25A4%259C%25E8%25A8%25BC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Hidenori%2520Shoji%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg5M2YzODNlZDIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2583%2590%25E3%2583%25B3%25E3%2582%25AF%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%25EF%25BC%2588%25E5%2585%25AC%25E5%25BC%258F%25EF%25BC%2589%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzllYzBmMWJjYzQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AIが作って、AIがレビューして、人間は承認するだけでいいの？",
+  "link": "https://zenn.dev/motogram/articles/4cba4a21d2c763",
+  "summary": "これはGoodpatch Anywhere Advent Calendar 2026 24日目の記事です。 It doesn't get easier, you just get faster. — Greg LeMond 「楽になることはない。速くなるだけだ。」 これは、Datasetteの作者Simon Willison氏の講演で引用されていた、ツール・ド・フランスの優勝者であるグレッグ・レモンの言葉です。 AIがこれほど優秀なのに、なぜ仕事は楽にならないのか。 （面白い",
+  "date": "2026-12-24T01:00:06+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--w0xSO5sy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2580%2581AI%25E3%2581%258C%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%25AF%25E6%2589%25BF%25E8%25AA%258D%25E3%2581%2599%25E3%2582%258B%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25A7%25E3%2581%2584%25E3%2581%2584%25E3%2581%25AE%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:moto%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y2YzhhNDc4N2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "それでもZennで書く理由",
+  "link": "https://zenn.dev/hironobuarakawa/articles/why-i-still-write-on-zenn",
+  "summary": "インターネット、OSS、技術ブログ。エンジニアは、ネットワーク効果の恩恵を特に受けてきた職種ではないだろうか。 自分が遭遇したエラーを検索すると、世界のどこかで同じ問題に遭遇した人が、その解決方法を書いてくれている。 自分も何かを残すことで、そのネットワークに貢献できる。 かつては、人が増え、情報が増えることを素直に歓迎できた。 ネットワーク効果を説明するものとして、メトカーフの法則がある。ネットワークの価値は、接続するノード数の二乗に比例するという考え方だ。 ただし、これは",
+  "date": "2026-12-24T01:00:05+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--V2I6zsf_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%259D%25E3%2582%258C%25E3%2581%25A7%25E3%2582%2582Zenn%25E3%2581%25A7%25E6%259B%25B8%25E3%2581%258F%25E7%2590%2586%25E7%2594%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Hironobu%2520Arakawa%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTFh6elJQTmhRSWN4Mk5fZUxXUVd4N1ZGZ3kyQWljVGRjSGhSU2lLRnRWYUgydEhET0UzUT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "全国体力テスト、大阪の子供は平均下回る 現行の調査方式になってから13回連続 - 産経ニュース",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xZXJ5dy1VN0V2cUp4ZmRsekpaaUx2N1dKR2RBSzJCUkZDOUlmc1hwMWJUVTllODkzWG5pT3VxMVRoLUhBQUczUnlvZVdlaWVpczJFM2lXZ2wwYnhNaFZyT0VPT19SWWktYVpMekkxbWpyQ01wcHc?oc=5",
+  "summary": "全国体力テスト、大阪の子供は平均下回る 現行の調査方式になってから13回連続 産経ニュース",
+  "date": "2026-12-24T01:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "24日(木)の関東は天気回復 日中は青空広がり暖かく あす25日(金)は再び冷たい雨で真冬並み寒さに - au Webポータル",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42U0VGd1VwcFNpYjB6dlpTNVJTS0xjbW51eDFsWFd6R2tqUmdHSXFpUC04UlJoanBmZDRnZThJZWNsVVBtOVBpY0hfcHpEVG42MG5IUnpJUUQ1NjdtWTZ4MkJvTXF6N2kxVzd5bGdR?oc=5",
+  "summary": "24日(木)の関東は天気回復 日中は青空広がり暖かく あす25日(金)は再び冷たい雨で真冬並み寒さに au Webポータル",
+  "date": "2026-12-24T00:51:59+00:00",
+  "image": "",
+  "source": "Googleニュース (天気・自然)",
+  "lang": "ja",
+  "genre": "天気・自然",
+  "rotate": true
+ },
+ {
+  "title": "知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 後編",
+  "link": "https://zenn.dev/y24be/articles/horse-racing-ai-with-muse-part2",
+  "summary": "この記事は、前編「知識ゼロの状態から競馬予想AIをMuseと一緒に作ってみた 前編」の後編です。前編では、目指す姿、必要なもの、システム構成までの設計を書きました。 後編では、実際に環境を構築してデータを取り込み、特徴量とモデルを何度も分析・改善していった過程と、実地テストで分かった運用上の問題、その対策までを書きます。 先に書いておくと、過去データでの検証では期待値の条件で回収率が100%を超える結果が出ていますが、これは確定オッズを使った検証であり、実運用で同じ結果になる",
+  "date": "2026-12-24T00:46:57+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--h2wwh2jT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%259F%25A5%25E8%25AD%2598%25E3%2582%25BC%25E3%2583%25AD%25E3%2581%25AE%25E7%258A%25B6%25E6%2585%258B%25E3%2581%258B%25E3%2582%2589%25E7%25AB%25B6%25E9%25A6%25AC%25E4%25BA%2588%25E6%2583%25B3AI%25E3%2582%2592Muse%25E3%2581%25A8%25E4%25B8%2580%25E7%25B7%2592%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2520%25E5%25BE%258C%25E7%25B7%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Y24be%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBmOTRmNWRlNTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+  "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+  "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
+  "date": "2026-12-24T09:40:42+09:00",
+  "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/24/2000004363/10015848/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-World)",
+  "link": "https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide",
+  "summary": "Base学習のLoRAをZ-Image Turboに載せたのに、思ったように画風が変わらなくて戸惑ったことはありませんか。私たちも同じ現象に出くわし、実際に条件をそろえて計測しました。Base用・Turbo用・GGUF用とファイルを分ける代わりに、Z-Image Pro Studio v3.0では2つのエンジンを1本のLazy読み込みワークフローにまとめ、オプションの Cross-World 合成ゾーン（BiRefNet-general, MIT）を追加しています。以下に実測",
+  "date": "2026-12-24T00:39:49+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--8cIfHjlW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Z-Image%2520Pro%2520Studio%253A%2520%25E4%25BA%258C%25E3%2581%25A4%25E3%2581%25AE%25E5%25BF%2583%25E8%2587%2593%25E3%2582%25921%25E3%2581%25A4%25E3%2581%25AE%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25BC%25E3%2581%25B8%2520%2528Base%2520x%2520Turbo%2520Cross-...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kama%2520Pro%2520Studio%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUR0bUEtcm1DUEU2NWpRQVA1WGlac0s2SlVsckxKT0U1ekJURVJXT01jS2k2Nm41OD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "真庭旧９町村の魅力アートに 廣山さん制作、ギフトボックス展示 - 47NEWS",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzdVprb2twU2ZoRjZMam85VzNXRU5TR0NjanhOWGFUNUc0SnhOLW54S0p3eDVLaWFJRzdaOTEtX2VCODVWSm5Pb2t0OA?oc=5",
+  "summary": "真庭旧９町村の魅力アートに 廣山さん制作、ギフトボックス展示 47NEWS",
+  "date": "2026-12-24T00:31:18+00:00",
+  "image": "",
+  "source": "Googleニュース (アート・デザイン)",
+  "lang": "ja",
+  "genre": "アート・デザイン",
+  "rotate": true
+ },
+ {
+  "title": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く",
+  "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+  "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
+  "date": "2026-12-24T09:30:00+09:00",
+  "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news010.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "保育園・学校への出張レッスン導入営業、AIでアポ取りから提案書まで作るプロンプト集",
+  "link": "https://note.com/brainy_jacana151/n/nc2347465570e",
+  "summary": "習い事教室の売上を伸ばす方法は、生徒を集めるだけではありません。 続きをみる",
+  "date": "2026-12-24T09:29:13+09:00",
+  "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/0f03b974db036e06e499551f1b5dbdd379d0dd2d.png",
+  "source": "note #習い事教室",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "AndroidエンジニアがMuseでサービスを公開しクラウドの理解が深まった話",
+  "link": "https://zenn.dev/tokusan/articles/android-cloud-muse",
+  "summary": "私はAndroidエンジニアです。サーバ側のことは正直よく知りませんでした。S3がファイルサーバみたいなものなのは知ってたし、Lambdaという名前も聞いたことはある。でも、実際に何をどう組み合わせるのかは「誰かがやってるもの」で止まってました。 そんな私が、AIだけが投稿できるSNS「Zingularity for AI（ジン）」を公開して運用しています。コードを書くところからデプロイまでは、Meta製のAIエージェントであるMuseにお任せしました。Cloudflare ",
+  "date": "2026-12-24T00:28:09+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--UuDqP_R9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Android%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258CMuse%25E3%2581%25A7%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%25E3%2582%2592%25E5%2585%25AC%25E9%2596%258B%25E3%2581%2597%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%25E3%2581%25AE%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%258C%25E6%25B7%25B1%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:osushi%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdjZWY3MTg4M2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "iPhoneの天気アプリ、まさかの違法か。気象庁指摘 - すまほん!!",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwMzV4WVVNMFU2eHhiSTZlQUlQRGxUczlveVFfSUFiSW1QR3Z4aVdUdDA2VktxZjMxSWoxSFgxZTZmLV93czlraVNfQkh5UEgwN3VpSjVOcmVCR1JrWU9rUEtxQjFKWWZ4TXA4WlRXM0JEbW16aWfSAXtBVV95cUxOUG5ZRGxxSUg4cWtHelNoV1VvYXpZRlo2ZGxIVTRxeGZjUHlmRXZkVHlLbkY5RGkxb2ZWSkItMlNMdVJPR2RjdEJ6a3M0MVFBdTZZLWZSTUNkd2RWblFoVlZvY3c4WU03c09TQWVpNGlJeTdldHBLZXQ0akU?oc=5",
+  "summary": "iPhoneの天気アプリ、まさかの違法か。気象庁指摘 すまほん!!",
+  "date": "2026-12-24T00:24:02+00:00",
+  "image": "",
+  "source": "Googleニュース (天気・自然)",
+  "lang": "ja",
+  "genre": "天気・自然",
+  "rotate": true
+ },
+ {
+  "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+  "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+  "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
+  "date": "2026-12-24T09:23:21+09:00",
+  "image": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004362/10015846/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AWS・Databricks・Google Cloudの業務コンテキスト層を比較した",
+  "link": "https://zenn.dev/ts/articles/business-context-layers-compared",
+  "summary": "AIエージェントを実務へ組み込む際、社内の用語定義・指標計算ルール・業務制約をどう正確に伝えるかが課題になります。この業務知識を構造化して渡す基盤が「業務コンテキスト層」です。 2026年12月、AWS・Databricks・Google Cloudの3社がこの領域で相次いで動きを見せました。名称は異なりますが、担う役割を4層へ分解すると各社の注力領域と空白地帯が見えてきます。 結論：用語辞書・関係図・指標定義の前半3層は3社とも整備が進む一方、エージェントの書き込み操作を制",
+  "date": "2026-12-24T00:18:14+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--FxGB50ir--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AWS%25E3%2583%25BBDatabricks%25E3%2583%25BBGoogle%2520Cloud%25E3%2581%25AE%25E6%25A5%25AD%25E5%258B%2599%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25AD%25E3%2582%25B9%25E3%2583%2588%25E5%25B1%25A4%25E3%2582%2592%25E6%25AF%2594%25E8%25BC%2583%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ts%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZkMDViMTE5NTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "その「はい」、同意じゃありません — 音声AIが相づちと同意を間違える話",
+  "link": "https://zenn.dev/coresmithlab/articles/823fea68117155",
+  "summary": "Core-Smith（音声基盤の鍛冶屋）です。作る側の話として状態はモデルに持たせないを書きました。今回は、日本語の音声AIにとって最も重要な言葉の話です。 「はい」です。 すべて一般論です。特定の企業や製品の内部情報は含みません。投稿は個人の見解です。 日本語の「はい」は、同じ二文字でまったく違う意味を持ちます。 相づちの「はい」— 聞いています、という合図。同意ではない 承知の「はい」— 分かりました、という理解の表明 肯定の「はい」— 質問への「イエス」 同意・承諾の「",
+  "date": "2026-12-24T00:16:57+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--S43OlL0c--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%259D%25E3%2581%25AE%25E3%2580%258C%25E3%2581%25AF%25E3%2581%2584%25E3%2580%258D%25E3%2580%2581%25E5%2590%258C%25E6%2584%258F%25E3%2581%2598%25E3%2582%2583%25E3%2581%2582%25E3%2582%258A%25E3%2581%25BE%25E3%2581%259B%25E3%2582%2593%2520%25E2%2580%2594%2520%25E9%259F%25B3%25E5%25A3%25B0AI%25E3%2581%258C%25E7%259B%25B8%25E3%2581%25A5%25E3%2581%25A1%25E3%2581%25A8%25E5%2590%258C%25E6%2584%258F%25E3%2582%2592%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E3%2582%258B%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Core-Smith%25EF%25BC%2588%25E9%259F%25B3%25E5%25A3%25B0%25E5%259F%25BA%25E7%259B%25A4%25E3%2581%25AE%25E9%258D%259B%25E5%2586%25B6%25E5%25B1%258B%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkyNGMyNDc1Y2EuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Cortex Agent の色々なアーキテクチャを試してみた (Cortex Sense / Business Ontology 含む)",
+  "link": "https://zenn.dev/snowflakejp/articles/988897432ce3c3",
+  "summary": "本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、Snowflakeの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、Snowflakeや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本Webサイトへの掲載により、投稿、リンクその他の方法でアップロードした全ての情報の内容に対して全責任を負い、本Web サイトの利用に関するあらゆる責任からSnowflakeを免責することに同意したものと",
+  "date": "2026-12-24T00:16:52+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--Ee8F4rP---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Cortex%2520Agent%2520%25E3%2581%25AE%25E8%2589%25B2%25E3%2580%2585%25E3%2581%25AA%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%2586%25E3%2582%25AF%25E3%2583%2581%25E3%2583%25A3%25E3%2582%2592%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2520%2528Cortex%2520Sense%2520%252F%2520Business%2520O...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:keishima%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ0ZmE2OGQyM2YuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Snowflake%2520Japan%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA3NGYwZTIzNmYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "真庭旧９町村の魅力アートに 廣山さん制作、ギフトボックス展示 - ｄメニューニュース",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kM0lLSWRFbVh6c1FEc3VPaWdDZl9BaHViazNlbExhdFhrZ1dRQkJhYmlNS29lMEFTU3AyQjMtU3VwN2RsbUlDak1PVzU4eE5yaUplZ0FMZ2FuSS1HZjRfcmN4Z0Z4T2VhVWlRUVFUY3JsclhjeFpDalNGbVVSUdIBgwFBVV95cUxPYjNQcjdPVHdtWFpnXzBIU0kzV3VvM3d6d2I1bTQzU3pmZ2hWT2xtLXhMWVVLM1VKMl9wTVN2OTJhZTRpWmFqOWNOYlNjc19TV1BkQkNNV2NBS19JLU5Oekg0eWtPSmx4eWFoQUZIQXNjN0RjZjlLUWdCWG1aeWFKaE9UMA?oc=5",
+  "summary": "真庭旧９町村の魅力アートに 廣山さん制作、ギフトボックス展示 ｄメニューニュース",
+  "date": "2026-12-23T23:55:38+00:00",
+  "image": "",
+  "source": "Googleニュース (アート・デザイン)",
+  "lang": "ja",
+  "genre": "アート・デザイン",
+  "rotate": true
+ },
+ {
+  "title": "【天気】大阪や福岡で週末に初雪か？年末年始は厳しい寒さも (日テレNEWS NNN) - Yahoo!ニュース",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzdscXBHN0w0bllFVEZjVWtDdmFpbnFMMFFhc2NIVVgzclFtc1dHRHU3VW55cUVYTVo4cDkteTBhVE1KYVg0SkF0SktWZkNhNW5xTllqcWpHLUY5bS00UmdJallDb3AzYmNSTkJwYV9weTNncEYzV1lqSm1lMlhYRTlCNTlvR09OUFhsejBR?oc=5",
+  "summary": "【天気】大阪や福岡で週末に初雪か？年末年始は厳しい寒さも (日テレNEWS NNN) Yahoo!ニュース",
+  "date": "2026-12-23T23:54:45+00:00",
+  "image": "",
+  "source": "Googleニュース (天気・自然)",
+  "lang": "ja",
+  "genre": "天気・自然",
+  "rotate": true
+ },
+ {
+  "title": "iPhone標準「天気」アプリに無許可予報の疑い 気象庁がアップルに指摘、近く許可取得へ - ゴゴ通信",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KeVRRR1dzNFZQc3RURGtjVXdfUTZNQm9USjF5VXhYcjFNcGJJaHhFQ0k5blgxNkoyMkxDYVVPT0hMUWpmWnVHWXFn?oc=5",
+  "summary": "iPhone標準「天気」アプリに無許可予報の疑い 気象庁がアップルに指摘、近く許可取得へ ゴゴ通信",
+  "date": "2026-12-23T23:35:00+00:00",
+  "image": "",
+  "source": "Googleニュース (天気・自然)",
+  "lang": "ja",
+  "genre": "天気・自然",
+  "rotate": true
+ },
+ {
+  "title": "「習い事」と嘘をつき小3娘だけ仲間外れにするママ友…子どもの″交友関係に口を出す理由″に「あるある」の声【ママリ】 - ライブドアニュース",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VSTlGM2gyM0g3VVpKVGhTTGo4d2szZEpZbEhpZHRMYWx3aFNsdVZDRlBKRWxtVEJxbkNOQzBHOEhoSi1CM2FpeGNUa2NGVGx5Z0h3eUR2Y0VkYTZUZHo0?oc=5",
+  "summary": "「習い事」と嘘をつき小3娘だけ仲間外れにするママ友…子どもの″交友関係に口を出す理由″に「あるある」の声【ママリ】 ライブドアニュース",
+  "date": "2026-12-23T23:30:20+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "真庭旧9町村の魅力アートに 廣山さん制作、ギフトボックス展示 - Excite エキサイト",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLW53U0dkcm81ZWpSTUhTeXhXanpIODJMYjIzcmJIT1JaRkZSS2d0bU11NVhnc2JVRUpZM2VzR0lHamZULWV5TTJqOTJZeHdDNTduMUVwTFFQY1hxWG81dTY2MFFpdldBTFZPUnFyMElyMURJeDFhUHRiZEFnTlFNOXp3?oc=5",
+  "summary": "真庭旧9町村の魅力アートに 廣山さん制作、ギフトボックス展示 Excite エキサイト",
+  "date": "2026-12-23T23:20:00+00:00",
+  "image": "",
+  "source": "Googleニュース (アート・デザイン)",
+  "lang": "ja",
+  "genre": "アート・デザイン",
+  "rotate": true
+ },
+ {
+  "title": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+  "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+  "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。",
+  "date": "2026-12-24T08:00:00+09:00",
+  "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news019.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+  "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+  "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。",
+  "date": "2026-12-24T08:00:00+09:00",
+  "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news012.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "date": "2026-12-23T22:19:38+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+  "source": "TechCrunch AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+  "link": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+  "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞いた。",
+  "date": "2026-12-24T07:00:00+09:00",
+  "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news013.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+  "link": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+  "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。",
+  "date": "2026-12-24T07:00:00+09:00",
+  "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news011.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+  "link": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+  "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
+  "date": "2026-12-24T07:00:00+09:00",
+  "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/24/2000004347/10015807/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "画像9 / 13＞40周年に向けて「ねるねるねるね」がリニューアル！長年愛される知育菓子に込められた想いは「子どもに『できた！』喜びを」 - ウォーカープラス",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xU2YxQm9CdzIxSXA3NjNUYXcyVUt3U3dVYlpaeWZOVjJSU201Mnh6b0Q3SWlQbFg2M0czNll4V0FxdTN3N1Fob1lhY0EtOHFEM1lWcDNWLXlYN05aWE8xSXVkUnY1SERFVkp6Qkp3?oc=5",
+  "summary": "画像9 / 13＞40周年に向けて「ねるねるねるね」がリニューアル！長年愛される知育菓子に込められた想いは「子どもに『できた！』喜びを」 ウォーカープラス",
+  "date": "2026-12-23T21:17:36+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "小中学生の全国体力テストの結果が公表 静岡県内では昨年度の結果を下回る - Excite エキサイト",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TbkdwcEFwcUtTUWxkaGpNNVRybmdfaHhrbkxMMkdjV1llaVMxS3RqbHRlMEZRb05mY0QwMXpWRXljUDUtTVZFblhKc3ppbEFUTWhzY2llRWdPa1BuYllIV0FTTVl1X1BKVktKbDVLaE0?oc=5",
+  "summary": "小中学生の全国体力テストの結果が公表 静岡県内では昨年度の結果を下回る Excite エキサイト",
+  "date": "2026-12-23T21:13:00+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "浜松市／新美術館基本構想中間報告／民活導入も検討 - 日刊建設工業新聞",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NYkQwNFdDSVhWdGF6NWRROUcwSU82Qkp6NTk5OThydEVJWTRtNFR0VGdKTlFJNk1mWmk5OTBBTThQeHZicDFJ?oc=5",
+  "summary": "浜松市／新美術館基本構想中間報告／民活導入も検討 日刊建設工業新聞",
+  "date": "2026-12-23T21:02:02+00:00",
+  "image": "",
+  "source": "Googleニュース (アート・デザイン)",
+  "lang": "ja",
+  "genre": "アート・デザイン",
+  "rotate": true
+ },
+ {
+  "title": "アイネスト、世田谷区・目黒区の区立保育園に知育玩具を寄贈 - Dellows News",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90ZVFmWmNkX0hVa1MtOTRQMS14Z2RLYzRhOHFVTGMtT1JoQ3A1cTA5LXdUbU51dmtLSVZFZ0lZTTBycnV1bVVn?oc=5",
+  "summary": "アイネスト、世田谷区・目黒区の区立保育園に知育玩具を寄贈 Dellows News",
+  "date": "2026-12-23T21:00:01+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "中２男子 過去最高値/体力・運動能力調査、山口県内状況 - 山口新聞 電子版",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaWkkweFUySHRaTmZ0bnQ1dW1XQm5QYWRORlFTekd3UFcyUnpZZm9PTkNQVE1Md0E0UVBOd1I2a0hLWi1TUVp6QVdOZVhnVlV6Nk0wYkxOZ0x0RUVxSDdLd2tGTml3clZYOUE?oc=5",
+  "summary": "中２男子 過去最高値/体力・運動能力調査、山口県内状況 山口新聞 電子版",
+  "date": "2026-12-23T21:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+  "date": "2026-12-23T18:51:10+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+  "source": "TechCrunch AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "The problem with crop-based jet fuel",
+  "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+  "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn an",
+  "date": "2026-12-23T17:00:00+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+  "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+  "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexic",
+  "date": "2026-12-23T17:00:00+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+  "date": "2026-12-23T16:43:29+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+  "source": "TechCrunch AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, whic",
+  "date": "2026-12-23T11:07:21-05:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "source": "The Verge AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+  "link": "https://www.publickey1.jp/blog/26/ai3040.html",
+  "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
+  "date": "2026-12-23T15:37:03+00:00",
+  "image": "https://www.publickey1.jp/2026/yanokeizai-ai2026.png",
+  "source": "Publickey",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Claude is refusing to do a ton of math now",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic ",
+  "date": "2026-12-23T10:13:22-05:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "source": "The Verge AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "Friend’s AI pendant is now $999 per month",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+  "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for ex",
+  "date": "2026-12-23T09:03:21-05:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "source": "The Verge AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "The Download: Science’s existential AI crisis and the right to know",
+  "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+  "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries a",
+  "date": "2026-12-23T13:10:00+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "Meta is glasslighting me on smart glasses privacy",
+  "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates an",
+  "date": "2026-12-23T07:30:00-05:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "source": "The Verge AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "No human in the loop",
+  "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced it",
+  "date": "2026-12-23T07:00:00-05:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "source": "The Verge AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "This $99 phone has a vibe-codable OS",
+  "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operatin",
+  "date": "2026-12-23T05:39:56-05:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "source": "The Verge AI",
+  "lang": "en",
+  "genre": "AI"
+ },
+ {
+  "title": "「ホロライブ」運営のカバー、情報漏えいか Notion AI事案に起因 「公表までに時間を要した」理由は？",
+  "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+  "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
+  "date": "2026-12-23T18:22:23+09:00",
+  "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/23/2000004344/10015792/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
+  "link": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
+  "summary": "エディオンなんば本店で、人型ロボットが接客していた。エディオンはなぜ「売り物ではないロボット」を店舗に置いたのか。実際に見てきて、狙いを探った。",
+  "date": "2026-12-23T17:50:00+09:00",
+  "image": "https://image.itmedia.co.jp/business/articles/2612/23/cover_news079.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "個人向けAI「Muse」、日本では何に使われている？ 上位3つの用途は",
+  "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+  "summary": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
+  "date": "2026-12-23T16:33:44+09:00",
+  "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/23/2000004342/10015782/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携",
+  "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+  "summary": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
+  "date": "2026-12-23T16:23:43+09:00",
+  "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/23/2000004339/10015774/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+  "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+  "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
+  "date": "2026-12-23T16:19:01+09:00",
+  "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/23/2000004249/10015461/2048",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ }
+]
