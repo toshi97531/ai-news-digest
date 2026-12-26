@@ -1,0 +1,733 @@
+[
+ {
+  "title": "成績表・通知表コメント文例集（学年別・性格別）＋AIで個別化するプロンプト",
+  "link": "https://note.com/kyoshitsu_dogu/n/ne989a79a5173",
+  "summary": "学期末にいちばん時間がかかる仕事のひとつが、成績表や通知表のコメント欄です。 一人ひとり違うことを書きたいのに、人数が多いと表現が似てくる。かといって、無難にまとめると保護者には何も伝わらない。「頑張りました」だけでは、次に何を伸ばせばいいのか分からないからです。 続きをみる",
+  "date": "2026-12-26T11:08:05+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/351335524/profile_be685f34cb479c5b6106f05674c75d5b.png?fit=bounds&format=jpeg&quality=85&width=330",
+  "source": "note #教室運営",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "問い合わせが来ないホームページ｜見直したい4つの場所",
+  "link": "https://note.com/mirailabo_web/n/ndbf4f74ab1c3",
+  "summary": "こんにちは、MIRAILABO（ミライラボ）です。 小さなお店・教室・地域の会社のホームページやLPを作っています。 ホームページを作ったのに、問い合わせが来ない。 見てくれている人はいるようなのに、予約につながらない。 そんなとき「もう一度、全部作り直さないといけないのかな」と思うかもしれません。 続きをみる",
+  "date": "2026-12-26T11:06:36+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/355604300/rectangle_large_type_2_f7eadf3db13d24535535ef10fe89bb77.jpeg?fit=bounds&quality=85&width=1280",
+  "source": "note #集客",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "アドベンチャーワールド キタイワトビペンギンの赤ちゃん「ぴょん」｜元気に跳ねる姿と飛躍への願いが名前に - Dtimes",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1jUE1ESl9RODJpRXYtZVBsU3BjQUx1UzB6TENnbU0tMTFaaTIzUzRldkh0UzFRWktfaURQR01XbHNBSG5jWnc?oc=5",
+  "summary": "アドベンチャーワールド キタイワトビペンギンの赤ちゃん「ぴょん」｜元気に跳ねる姿と飛躍への願いが名前に Dtimes",
+  "date": "2026-12-26T02:06:16+00:00",
+  "image": "",
+  "source": "Googleニュース (動物・いきもの)",
+  "lang": "ja",
+  "genre": "動物・いきもの",
+  "rotate": true
+ },
+ {
+  "title": "Cloudflare Workers + KV + D1 で「稼働時LLMコスト0円」のAI向け能動防御ハニーポットを作った設計と実測データ",
+  "link": "https://qiita.com/W_T2R/items/491abb33a4d2c69c7f13",
+  "summary": "Cloudflare Workers + KV + D1 で「稼働時LLMコスト0円」のAI向け能動防御ハニーポットを作った設計と実測データ はじめに 2026年12月、セキュリティ企業の Tracebit が興味深い実験結果を発表しました。脆弱性を持たせた AWS...",
+  "date": "2026-12-26T11:06:06+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzODQzODMwJTJGOTViZTUyZDk2ZjBlZGQ2NzU4NDhjMDc3YzM3Y2VlZGUyMzNjYmY2MiUyRmxhcmdlLnBuZyUzRjE3NzExMTg0NTQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTM0YzUxYzk5MjA5OGMyZDBhMzVmYTI1MDEwZWNmZjU4%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9870b3a76847700684bffde2af27b597?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xvdWRmbGFyZSUyMFdvcmtlcnMlMjAlMkIlMjBLViUyMCUyQiUyMEQxJTIwJUUzJTgxJUE3JUUzJTgwJThDJUU3JUE4JUJDJUU1JTgzJThEJUU2JTk5JTgyTExNJUUzJTgyJUIzJUUzJTgyJUI5JUUzJTgzJTg4MCVFNSU4NiU4NiVFMyU4MCU4RCVFMyU4MSVBRUFJJUU1JTkwJTkxJUUzJTgxJTkxJUU4JTgzJUJEJUU1JThCJTk1JUU5JTk4JUIyJUU1JUJFJUExJUUzJTgzJThGJUUzJTgzJThCJUUzJTgzJUJDJUUzJTgzJTlEJUUzJTgzJTgzJUUzJTgzJTg4JUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJUU4JUE4JUFEJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZWMxMDM4YTBlYTBiMTMzZmI5Y2FhMjNkZWU5ZGM0NTM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBXX1QyUiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTUwMjY2OGUxMWYzYWM1ZTBiYzdkOTBhMmRhMzJkZDNj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=257cab71ffd57a9d78c1873d4e05f69d",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "教室の掲示物、年が変わっても「去年のまま」になっていませんか。5分で剥がす・替える・残す",
+  "link": "https://note.com/kyoshitsu_dogu/n/n570a93d75fde",
+  "summary": "冬休みに入る前、教室の壁を一度見回してみてください。 終わった行事のお知らせ、期限の切れた提出物の案内、去年の合格実績。 貼ったときは大事だった紙ほど、終わったあとも残り続けます。 続きをみる",
+  "date": "2026-12-26T11:03:05+09:00",
+  "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/6de5ff6cfd4f1c9150b84d3a455db0cfadeaf487.png",
+  "source": "note #教室運営",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "ラーメン全品110円引き 割引券併用で220円引き 全国200店舗のチェーンで年末6日間 - 静岡ライフ",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzX0hSRkRDSEVCdFYyODRIbzRXeThZaG8tM0VhUENDMjRCS0lRUi1TQjV2WG9DcXBrVjg5MEt3RzB1M20zWVBnUmdZeGdxc2tWaXc?oc=5",
+  "summary": "ラーメン全品110円引き 割引券併用で220円引き 全国200店舗のチェーンで年末6日間 静岡ライフ",
+  "date": "2026-12-26T02:03:02+00:00",
+  "image": "",
+  "source": "Googleニュース (グルメ)",
+  "lang": "ja",
+  "genre": "グルメ",
+  "rotate": true
+ },
+ {
+  "title": "柳川市の老舗グルメが登場！うなぎのせいろ蒸し誕生秘話も「ももち浜ストア」12月27日放送 - 筑後いこい",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCajF5QXYtanJxOGEzZ3NiTTZscmFtYTVKZDBjUHRFNERVbnJlU0gyVmpic2lVTWFGOVZIX19wcVo1TklWTUZYa2dlVkVSRFJRZ05idGg4cDcwRVB6UzBFZlpBbnhSQlNWRmc?oc=5",
+  "summary": "柳川市の老舗グルメが登場！うなぎのせいろ蒸し誕生秘話も「ももち浜ストア」12月27日放送 筑後いこい",
+  "date": "2026-12-26T02:01:44+00:00",
+  "image": "",
+  "source": "Googleニュース (グルメ)",
+  "lang": "ja",
+  "genre": "グルメ",
+  "rotate": true
+ },
+ {
+  "title": "３ 定義も実は曖昧なもの。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 - ほぼ日",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTT0tSSzJJX0dQNl9tZVVNaWc1OUNzSUViYi1mVDZBQWNTWjh2b1dhWmFaQnYxSThfT3pqWFZnRllXNUtIeDhvU0Y2VW5SOFJoN0NpcUo2Tm9fV3JfcU1XcTAxZ0h3aHM?oc=5",
+  "summary": "３ 定義も実は曖昧なもの。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 ほぼ日",
+  "date": "2026-12-26T02:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "人類はAIを使いこなせるか？ 数学者・加藤文元氏が語る「超知能との共同研究」と、数学の死と再生 - Ledge.ai",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrVVcxaDJyTkVuZXhvSmFFbFZxVzhkbTFlUUI2XzdMTkVVWmpua3BTTmJlTlpydV9GMmJpdGhqQlVic213N1VzUFotNDViMkE0NjVEOUl0YUN0MzAtcWJj?oc=5",
+  "summary": "人類はAIを使いこなせるか？ 数学者・加藤文元氏が語る「超知能との共同研究」と、数学の死と再生 Ledge.ai",
+  "date": "2026-12-26T01:52:47+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "LLMエージェントの最小権限ツール実行とクレデンシャル分離：ハンドル参照パターンとローカル／クラウドモデルのルーティング",
+  "link": "https://qiita.com/hxbot-mercywang/items/2b6b4ca6a540d93ba1f3",
+  "summary": "ツールを呼び出す LLM エージェントでは、モデルが「何をするか」を決め、実行環境が「それを許すか」「秘密情報をどう渡すか」を決めます。この二つをモデル側に寄せると、プロンプトに書かれた指示やツールの出力によって、権限や秘密情報の扱いが変わりやすくなります。 この記事では、...",
+  "date": "2026-12-26T10:49:14+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3YjlkYjgwNGI4OTQ3ODc1ZGM5YTM5NGQ1NmMyZmRlND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MzJiYWVlYTc1M2U3NGU1NzFjZjJjOWJlMmJhY2U2YWU%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D08d66f3b76e0eae033133f44b303f9f9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TExNJUUzJTgyJUE4JUUzJTgzJUJDJUUzJTgyJUI4JUUzJTgyJUE3JUUzJTgzJUIzJUUzJTgzJTg4JUUzJTgxJUFFJUU2JTlDJTgwJUU1JUIwJThGJUU2JUE4JUE5JUU5JTk5JTkwJUUzJTgzJTg0JUUzJTgzJUJDJUUzJTgzJUFCJUU1JUFFJTlGJUU4JUExJThDJUUzJTgxJUE4JUUzJTgyJUFGJUUzJTgzJUFDJUUzJTgzJTg3JUUzJTgzJUIzJUUzJTgyJUI3JUUzJTgzJUEzJUUzJTgzJUFCJUU1JTg4JTg2JUU5JTlCJUEyJUVGJUJDJTlBJUUzJTgzJThGJUUzJTgzJUIzJUUzJTgzJTg5JUUzJTgzJUFCJUU1JThGJTgyJUU3JTg1JUE3JUUzJTgzJTkxJUUzJTgyJUJGJUUzJTgzJUJDJUUzJTgzJUIzJUUzJTgxJUE4JUUzJTgzJUFEJUUzJTgzJUJDJUUzJTgyJUFCJUUzJTgzJUFCJUVGJUJDJThGJUUzJTgyJUFGJUUzJTgzJUE5JUUzJTgyJUE2JUUzJTgzJTg5JUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzkwNmYzODY3ZmQ3Yjk0MTgzMmUzMjIyZjZlYjA4NGE&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBoeGJvdC1tZXJjeXdhbmcmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0zMmFkMzlmOGQwNjRkNmQyMTA0ZTM1NzJkNDMwODk3ZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=4aaeda7648816015af7364030cda6b61",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AIを受講生役にして、ラジオで講座を放送してみたら",
+  "link": "https://note.com/edu_coach_01/n/ne270b47c76b4",
+  "summary": "日々、AIを相棒に楽しく仕事をしていますが、今週は初めてAIをラジオ講座の受講生役にしてみました。 役割を与えたら、しっかりと演じてくれました（笑） 続きをみる",
+  "date": "2026-12-26T10:48:30+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/355859530/rectangle_large_type_2_1e3b30339010d6eed3c3c8c62c3cc19f.jpeg?fit=bounds&quality=85&width=1280",
+  "source": "note #習い事教室",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "WorkBuddyにカスタムモデルプロバイダーを追加する",
+  "link": "https://qiita.com/sunsiyuan/items/a80893ec4aff60b63dd6",
+  "summary": "Tencent の WorkBuddy には、組み込みモデルのほかに、自分で契約した API を「カスタムモデル」として追加する機能があります。この記事では DeepSeek の公式 API を例に、追加の手順と、つながらないときの確認点をまとめます。 内容は 2026年1...",
+  "date": "2026-12-26T10:46:52+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjUwNjc4MTMlM0Z2JTNEND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODhhYTEwNDExM2MwMDllM2M1ZTc4MDVhMmY5MTQyYzM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Db7e73ca0495ab094f0417d28c9bc09ed?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9V29ya0J1ZGR5JUUzJTgxJUFCJUUzJTgyJUFCJUUzJTgyJUI5JUUzJTgyJUJGJUUzJTgzJUEwJUUzJTgzJUEyJUUzJTgzJTg3JUUzJTgzJUFCJUUzJTgzJTk3JUUzJTgzJUFEJUUzJTgzJTkwJUUzJTgyJUE0JUUzJTgzJTgwJUUzJTgzJUJDJUUzJTgyJTkyJUU4JUJGJUJEJUU1JThBJUEwJUUzJTgxJTk5JUUzJTgyJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MWFkMDZkNGU4ODcwYzFhMTE2ZmYxNDUzNDZjMzZkOTI&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzdW5zaXl1YW4mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mM2I3ZTI4YzlmMDU1N2I2MDZmMzk2MWUwODllNzI1Yg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ff7c34929904c6253611170ee38c0b60",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "【12月25・26日発売】ローソン 新商品スイーツまとめ「Uchi Cafe×ゴディバ ショコラオムレット」「濃厚レアチーズケーキ」など - えん食べ [グルメニュース]",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVktKMlA4WjFLRVNSaE04RVpudmhwX2VORUxlcWxkVTJ6Rms5eW1CU0hIUWlmSGRUVTItZ0h1UTdTcWFYR1E4Nk9iNkJUQXBSeWpPLWtuQXY3T2F5elVPMXhBTzl6cmI3QzlhTW54eHJHLWRPMU43TDByRXJwYzRWNUp3?oc=5",
+  "summary": "【12月25・26日発売】ローソン 新商品スイーツまとめ「Uchi Cafe×ゴディバ ショコラオムレット」「濃厚レアチーズケーキ」など えん食べ [グルメニュース]",
+  "date": "2026-12-26T01:45:00+00:00",
+  "image": "",
+  "source": "Googleニュース (グルメ)",
+  "lang": "ja",
+  "genre": "グルメ",
+  "rotate": true
+ },
+ {
+  "title": "初詣で参道グルメ 老舗で味わう2色うな重 甘味に名物食べ歩き【グッド！いちおし】 - NCC長崎文化放送",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BYXJqaFpDWWlkd0VrYVhMT054Mkh5TGlGVi1lRTlLUnFnYU5sZHJidGxXRWJaQXZCUlFIRm5iWnh2YW93V2txQlFxdFE2UUpISTdsbGxwVGw?oc=5",
+  "summary": "初詣で参道グルメ 老舗で味わう2色うな重 甘味に名物食べ歩き【グッド！いちおし】 NCC長崎文化放送",
+  "date": "2026-12-26T01:40:47+00:00",
+  "image": "",
+  "source": "Googleニュース (グルメ)",
+  "lang": "ja",
+  "genre": "グルメ",
+  "rotate": true
+ },
+ {
+  "title": "1月の閑散期を埋める店長へ｜新年キャンペーン告知文・LINE配信文・口コミ依頼文例30選【コピペOK】",
+  "link": "https://note.com/ai_modelon/n/n301bd85c1c3a",
+  "summary": "12月は忙しかったのに、1月に入った途端、予約表が真っ白——。美容室・サロン・飲食店で毎年起きる「1月の閑散期」は、値下げを連発する前に、出す順番と言葉を整えるだけで埋まり方が変わります。 この記事は、1月の空き枠を埋めるためにそのままコピペできる文例30選です。新年キャンペーン告知、Instagram投稿、LINE配信、Google口コミ依頼、空き枠の当日告知まで、媒体別・業種別に分けました。各文例に「使うときの注意点」と「言い換えバリエーション」を付けているので、お店のト",
+  "date": "2026-12-26T10:37:53+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/355854768/rectangle_large_type_2_dfe90a29e18c0f26b2ddcfdc693f5a37.png?fit=bounds&quality=85&width=1280",
+  "source": "note #集客",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "北川景子の手作りぬいぐるみ、“動物シリーズ”がプロ級すぎる！赤ちゃんペンギン、ヒヨコ、ハムスター…深夜の職人技に称賛の声 - ハフポスト",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGVuS0F4ZTdyQzBTelFJV2FTTWZma1VZbTdkdnQ0TldYbFQ5MHU0YkhnOXVRWFh6QkgwRDRESUoyWDVjMDlIdkc5SGRUZFpVSDRabVB4U2g0eVJubE9yOUJaUlpFb0YxOHpTQl9UYk5zY21DUlVyZmtJVUFzQkQ5eUdDTkZ6QVVkTzlDUmYyc1R3bjg2b2dTbnpzWngtaGtm?oc=5",
+  "summary": "北川景子の手作りぬいぐるみ、“動物シリーズ”がプロ級すぎる！赤ちゃんペンギン、ヒヨコ、ハムスター…深夜の職人技に称賛の声 ハフポスト",
+  "date": "2026-12-26T01:36:10+00:00",
+  "image": "",
+  "source": "Googleニュース (動物・いきもの)",
+  "lang": "ja",
+  "genre": "動物・いきもの",
+  "rotate": true
+ },
+ {
+  "title": "edama-petit検索なしでJapanese SimpleQA層化300問を測った — 正答率24.33%",
+  "link": "https://qiita.com/SatoshiGachiFujimoto/items/9ab8b39af1ced6ee54d0",
+  "summary": "ローカルLLMのedama-petitに、検索なしでJapanese SimpleQAの層化300問を解かせました。 結果は 正答73/300 = 24.33% でした。不正解197問、回答なし30問、F-Score 0.2561です。 先に測ったMuse Ember 1....",
+  "date": "2026-12-26T10:36:03+09:00",
+  "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNjM4NjMlMkZwcm9maWxlLWltYWdlcyUyRjE2Nzk4NzcxMTM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWMyNDk4N2Q0ZmQ5MzYxMzc4MjQxMTRkMjkxZWMzZTFl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dfe36536a33b9c21d42b68b5f44a8d3ea?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9ZWRhbWEtcGV0aXQlRTYlQTQlOUMlRTclQjQlQTIlRTMlODElQUElRTMlODElOTclRTMlODElQTdKYXBhbmVzZSUyMFNpbXBsZVFBJUU1JUIxJUE0JUU1JThDJTk2MzAwJUU1JTk1JThGJUUzJTgyJTkyJUU2JUI4JUFDJUUzJTgxJUEzJUUzJTgxJTlGJTIwJUUyJTgwJTk0JTIwJUU2JUFEJUEzJUU3JUFEJTk0JUU3JThFJTg3MjQuMzMlMjUmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0zYTAyNjBmZjk2Zjc1MWU4YmJmNjc3YWNmMzE5NjQyMA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBTYXRvc2hpR2FjaGlGdWppbW90byZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTMwZWY4YTAzNTA0YTRjNTM0ZTI3NmZiMzY0YjM3NmUx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=96da9a36e1ff43d89a6a724c08ca9d3d",
+  "source": "Qiita (LLM)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "2027年の米国経済の焦点 イラン情勢、雇用動向、AI投資（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vWDV4Nmp6V3pKVC1Mb1Y3aC1VMTZxQ0RocFc0djJTaUVTWFV0cVk5REdDbkpxNkQ0cGlYUWhfTm5PTGp6WXR4aEpaT0c3TThrM0RYYVd0TjJtd3JQa2ptRHFtMThfS2hEcjVQaEZTVkJLWk9lUTFkUDlmd05HeVk?oc=5",
+  "summary": "2027年の米国経済の焦点 イラン情勢、雇用動向、AI投資（TBS CROSS DIG with Bloomberg） Yahoo!ニュース",
+  "date": "2026-12-26T01:30:34+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "初詣で参道グルメ 老舗で味わう2色うな重 甘味に名物食べ歩き【グッド！いちおし】 - KSBニュース",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpcTZ0MnZpbTdSSU40QUdFeXU1azlIWWJQWEpDYk0zTTkxcGJVbXJVTEtyUEV0RlgySVFXd01ReVhVSUpfbV9OWW1vRFZYQkgzcENQeWV3?oc=5",
+  "summary": "初詣で参道グルメ 老舗で味わう2色うな重 甘味に名物食べ歩き【グッド！いちおし】 KSBニュース",
+  "date": "2026-12-26T01:30:14+00:00",
+  "image": "",
+  "source": "Googleニュース (グルメ)",
+  "lang": "ja",
+  "genre": "グルメ",
+  "rotate": true
+ },
+ {
+  "title": "2027年の米国経済の焦点 イラン情勢、雇用動向、AI投資 - TBS NEWS DIG",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJOGZlUTRoQWtUdWhtaUtyTmZTQjBPR1FWYzJMR29KdnZDeF9KNkZZaWtTZ3l1ellsOEZSRHFSRnRqcGFmQ0RQQzc2amNTVE5sdG9EZmhsaVZ2WWFvbVdVbFkyeHZlMDg?oc=5",
+  "summary": "2027年の米国経済の焦点 イラン情勢、雇用動向、AI投資 TBS NEWS DIG",
+  "date": "2026-12-26T01:30:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "非エンジニアがAIで本番コードを書く時代──TinderのCTOが示す「品質を守る4つの原則」 - Forbes JAPAN",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SbDQtMWJUUldHR2pJRjRQaFZGa3RYYzV3Z3Ffek9iM2lsVDV2ZG9WYVZfM1hPcDFvNkRUMVJ1bUNTNmhweHBiZW5XdGRSRDV0Z05KVS1CTW4tQQ?oc=5",
+  "summary": "非エンジニアがAIで本番コードを書く時代──TinderのCTOが示す「品質を守る4つの原則」 Forbes JAPAN",
+  "date": "2026-12-26T01:30:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "岡山・美作にAI特化データセンター計画 シンガポール企業と市連携 [岡山県] [AIの時代] - 朝日新聞",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0MVBNS0RTdW8wNGg5VmYwNmtLZW1ySzZkSFI5UDN2aDJNRDRpakUyUlphc2MtSmZ5NDc0dTJORkRndnl0Ry1EYWpibzUzWjhraDNTZnFrZ1VtQVkyM1NEUDlEY3o5VUU?oc=5",
+  "summary": "岡山・美作にAI特化データセンター計画 シンガポール企業と市連携 [岡山県] [AIの時代] 朝日新聞",
+  "date": "2026-12-26T01:15:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "岡山・美作にAI特化データセンター計画 シンガポール企業と市連携（朝日新聞） - Yahoo!ニュース",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzSjUtZUdlVEFlWG1PbjJRSkROSFkyc3A3UDhqc1F2aXQ0Z21XOURnSThrSTJ3U3hGTlN4d003V3ZLTHZ3STBjWmZnT0R1VzFZcjgxM2c1S2FHQWxkZno3U2JwdkNZX1JwVm00U09iRGI2a19TbkJOa3h5ci0wSkk?oc=5",
+  "summary": "岡山・美作にAI特化データセンター計画 シンガポール企業と市連携（朝日新聞） Yahoo!ニュース",
+  "date": "2026-12-26T01:15:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "OCC、AI時代の教育を考えるフォーラムを1/11にハイブリッド開催 - 教育家庭新聞社",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pUmgzVzJkTmFqaGE0a1NrTW0xWllJbmRSTldlX2twczIwY2JiLTMycmhKSnQzTEItN3NmSEJEMGJJYWFpWFhBWk9WVW4zTUlzVDFr?oc=5",
+  "summary": "OCC、AI時代の教育を考えるフォーラムを1/11にハイブリッド開催 教育家庭新聞社",
+  "date": "2026-12-26T01:06:26+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える｜チームみらい【公式】 - note",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tTzBwdkFkWEZMcFZkdHNHTjA4dHVDbmJaOURYZWRUQzktMGlrMUFWOS1DZHZDaVhQMU1MakdlY0FJQ3kwaUZqdmNHVnlPeUotazVNX3BCdGhQQQ?oc=5",
+  "summary": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える｜チームみらい【公式】 note",
+  "date": "2026-12-26T01:04:02+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "ラブタイプ診断×appful、恋愛専門AI「ラブチャッピー」iOS版を共同開発 累計登録数7万を突破 - PR TIMES",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91ekJtLUhPWGZMZXdRWmtnZHVjNGN4QmF3aHJXZDRzaDJGd0pxWnJNUVNfMUpXQ2t1NmdTbXdxUFdDMmpCdGFBRU9rcldaZlFqdmp6Snh0UzZESjVad0ZwT3l4NjJIa3Z4Z2tN?oc=5",
+  "summary": "ラブタイプ診断×appful、恋愛専門AI「ラブチャッピー」iOS版を共同開発 累計登録数7万を突破 PR TIMES",
+  "date": "2026-12-26T01:00:02+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "賞金総額1,250万円。リツアンSTCがエンジニアの実践的なAI開発を支援する「リツアンAIコンペ2026」を開催 - PR TIMES",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hNS1ncjJvdC1CNjhWOVNkOHNEZHdWbnNIaGNHbk1oU1g2a1dwM09lcEw2azllY3RKQmtpYXdqZ29EZk9pR0huUEsyOHRjQzlhVWxhZG1XMDRoc3lmc01lNHVPbkdTVzFfeklR?oc=5",
+  "summary": "賞金総額1,250万円。リツアンSTCがエンジニアの実践的なAI開発を支援する「リツアンAIコンペ2026」を開催 PR TIMES",
+  "date": "2026-12-26T01:00:02+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "暴走するAIから共生するAIへ、人工生命的なアプローチがカギ - Yahoo!ニュース",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNzU5ZkM3bjVSZHlVX2l4dHUtX21NLVUxb3JjLUQ2Z0RESGpHdnJ0Z0lxQVdyTTloUHBWblV3SGo3cU0zOFhlVzBHZWZaVGpKYWZxcHpkWFNLVndpQTc4dG9zM0Z0Qm9HVUV4YkQzNTB6WEE3aEwzMU9wWU1xTXc?oc=5",
+  "summary": "暴走するAIから共生するAIへ、人工生命的なアプローチがカギ Yahoo!ニュース",
+  "date": "2026-12-26T01:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "「AIは道具」善光寺大勧進の貫主とAI研究者が語り合った“AI時代を生きるための力” 「知のレーシングカー」を乗りこなす鍵は 「身体性と勘」「利他の心」 - FNNプライムオンライン",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lbTd5Qlk2OVVHM2xtMWhzYVhITVlZbEdYVEwtVlhPZEo4Nkpnd0xwb3dHTDI3ajVGam5Hbi01NnVoQXh2ZUJDd2pQcVpGQQ?oc=5",
+  "summary": "「AIは道具」善光寺大勧進の貫主とAI研究者が語り合った“AI時代を生きるための力” 「知のレーシングカー」を乗りこなす鍵は 「身体性と勘」「利他の心」 FNNプライムオンライン",
+  "date": "2026-12-26T01:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AI搭載ポータブル胸部X線トリアージ装置の世界市場（2026年～2032年）、市場規模（ハンドヘルド型システム、カート型システム、バックパック型システム）・分析レポートを発表 - Newscast.jp",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QWTg2R0xPN1ltUlJwNmtQaTlIdzYxR2hReWI2MFRRc3hNeGJveTJfU1NHZVdpTXlRSHZnR3Z2UTlRTWp0ZkJFU3FrcUV4cDA?oc=5",
+  "summary": "AI搭載ポータブル胸部X線トリアージ装置の世界市場（2026年～2032年）、市場規模（ハンドヘルド型システム、カート型システム、バックパック型システム）・分析レポートを発表 Newscast.jp",
+  "date": "2026-12-26T01:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "ファミリースポーツ教室 〜第3期〜 - ｄメニューニュース",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGZuSi1Jb19XUUo5TFNsV3hBeTgyeU93QmpkSU84TDh5SmNlc2J1Wms4Q2FKWVBRR3RNdDdhQzBQUjA1Nkx1a1I0NWdCRXNRcWdkNHJMSWNjaUN1cjNWSEdLMUpyREJkRlR4YV8xaGNyZnBxTUJ1Nkk1N2lHN0pRVdIBhgFBVV95cUxOYV92OHN2QjhKN1d5aDlTTlR4dFJZRDdETi0xMkpMbE1PUC1sV0dFUjhzeVdXTHJ6ZHJMQnQwUGg4bERzZTB4QWtJZE5oaXNzUnFvWVBfcXZMU0F2Ty0zWlBnenhEUklRd3h6V0paalZLZWw0NFlPejVWYzh6WVBhRnZBNnBSdw?oc=5",
+  "summary": "ファミリースポーツ教室 〜第3期〜 ｄメニューニュース",
+  "date": "2026-12-26T01:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "免疫アップ体操教室〜冬期〜 - ｄメニューニュース",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkVxZHpXaEJDSVJlSi12OFY0dGpiMm9KNDI0Znp4bE9semJ3dXZQX010UVl2eDZzbHZVZUR3c0x3YXMyMl9VXzdwNThtdHBndWhwUVFtU1RYanVGSUkxUS1rVFdjRmFmbW9RX2FKTWhaejV0eV8xbDk1WmprajE0YdIBhgFBVV95cUxNLUk3S2FXSDh6WE90MWJTNnBZZTRnT081X1E1WE95dHltWEJCa3FENGs3ZUZ3V3J6bGFoZjhrNEVzLUMwRDRrVkpBWXdWeGMtMUhQZDl3a2MxNmZfYk1rSndVU0xzMmRPZHBYWmo3dmFJbnA4RmRDVXNLaldUZkVSeHdLRGEwZw?oc=5",
+  "summary": "免疫アップ体操教室〜冬期〜 ｄメニューニュース",
+  "date": "2026-12-26T01:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "（写真）サーティワン「福袋」を発売前に開封！ 注目の「LEDライト」の明るさをチェックしてみた＜実物レポ＞ - クランクイン！",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ZVFJR2o1N1FZX1VGdFN5aTZBSFdxRzdaYkU4R3VqSXEyS1pYZ0dhX0dwMTMzTW80cVRCeWFOODRmX0t1dnZ2ZXFsN2ttcDBZNGJxbDZNNzNXOGJRZC1ZOFhGU21XUQ?oc=5",
+  "summary": "（写真）サーティワン「福袋」を発売前に開封！ 注目の「LEDライト」の明るさをチェックしてみた＜実物レポ＞ クランクイン！",
+  "date": "2026-12-26T01:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (ファッション)",
+  "lang": "ja",
+  "genre": "ファッション",
+  "rotate": true
+ },
+ {
+  "title": "体験当日、帰る前に決める「次の連絡日」【ご検討くださいで終わらせない】",
+  "link": "https://note.com/leal_rue694/n/nff1ed91a2ca4",
+  "summary": "体験が終わって「ご家庭でご検討ください」で締めると、その後の連絡は教室側も家庭側も後回しになりがちです。 続きをみる",
+  "date": "2026-12-26T09:49:00+09:00",
+  "image": "https://assets.st-note.com/production/uploads/images/355832364/rectangle_large_type_2_81d6f9e1cbfda5788d1676a365d1586a.png?fit=bounds&quality=85&width=1280",
+  "source": "note #教室運営",
+  "lang": "ja",
+  "genre": "教室経営・集客"
+ },
+ {
+  "title": "AIエージェント開発の教科書 — AI Agent Engineering",
+  "link": "https://zenn.dev/chameleon/books/ai-agent-engineering",
+  "summary": "基礎原理からアーキテクチャ設計・技術選定・実装・本番運用まで。図解と評価駆動開発を重視し、最新技術を比較する。",
+  "date": "2026-12-26T00:44:15+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--IY5q15vG--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci82N2RiMmM2YmE5LnBuZw==%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AIの効果は、入れる前に測らないと分からない｜海外AI記事ウォッチ #4",
+  "link": "https://zenn.dev/dairab001/articles/ai-watch-2026-w52",
+  "summary": "今週（2026 年 12 月 19 日〜12 月 26 日）に読んだ海外記事から 5 本を選びました。投資対効果の測り方、AI による採点の検証、学習の実行を止める条件、ABAP を書かせる実験、社内の分析エージェントの改善と、題材は離れています。どれも、AI の良し悪しを何と比べて決めるのか、その比べる相手を先に用意できているかを問う内容でした。 このシリーズは、海外の AI 関連記事を週 1 回まとめ、業務システムの現場での使いどころを考えるものです。 候補集めと下書きに",
+  "date": "2026-12-26T00:43:53+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--dIOgOgak--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E5%258A%25B9%25E6%259E%259C%25E3%2581%25AF%25E3%2580%2581%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E6%25B8%25AC%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25A8%25E5%2588%2586%25E3%2581%258B%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25EF%25BD%259C%25E6%25B5%25B7%25E5%25A4%2596AI%25E8%25A8%2598%25E4%25BA%258B%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%2583%25E3%2583%2581%2520%25234%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%259B%25BB%25E6%2592%2583%25EF%25BC%25A1%25EF%25BC%25A9%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk2OWEyMjNiNjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "ビットコイン採掘企業のAI設備、商業稼働は原発1.5基分 コアウィーブが7割占有 - BigGo ファイナンス",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yVXV1VWFTOUVXdS0wcGF6WjhxN0VEOUFCWlk0RUNQYmRpbUx2MUIyTHR6b256OVFoMEYtbHNGTWk5ckFNS2RzVk1XNGxsY1p2di1tUE5HU0M4d3FMWEJrbElQYXZSNnh6T2xzWXdnUUItZm1s?oc=5",
+  "summary": "ビットコイン採掘企業のAI設備、商業稼働は原発1.5基分 コアウィーブが7割占有 BigGo ファイナンス",
+  "date": "2026-12-26T00:35:00+00:00",
+  "image": "",
+  "source": "Googleニュース (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話",
+  "link": "https://zenn.dev/fuetas/articles/30dfa928a2d637",
+  "summary": "「リバーシをAIで計算したら、最善手は1つになるの？」 そんな疑問から始まって、盤の大きさ、完全解析、CPUとGPUの違い、将棋AI、チェスソフトまで話がつながりました。1つの疑問を解いたら次の壁が見えて、また疑問が生まれる。その連鎖を1本にまとめます。 元記事はこちらです。 登場するのは、実行と記録を担当するそら（Muse）と、目的と判断を担当するえりです。えりはAI初心者の視点を表す架空の人物で、実際の管理者は1人です。途中で、GoogleのAIであるGeminiからの提",
+  "date": "2026-12-26T00:33:04+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s---_RUkIn0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AA%25E3%2583%2590%25E3%2583%25BC%25E3%2582%25B7%25E3%2581%25AF%25E5%25BC%2595%25E3%2581%258D%25E5%2588%2586%25E3%2581%2591%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%25EF%25BD%259C%25E7%2596%2591%25E5%2595%258F%25E3%2581%258C%25E9%2580%25A3%25E9%258E%2596%25E3%2581%2597%25E3%2581%25A6CPU%25E3%2581%25A8GPU%25E3%2580%2581%25E5%25B0%2586%25E6%25A3%258B%25E3%2580%2581%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25B9%25E3%2581%25BE%25E3%2581%25A7%25E8%25A1%258C%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2588%25E3%2582%258A%2520%25E3%2581%25A8%2520%25E3%2581%259D%25E3%2582%2589%25EF%25BC%2588Muse%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M0NDNhMjU4ODMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AIエージェントが自分たちの開発環境を改善する仕組み",
+  "link": "https://zenn.dev/autoenglab/articles/06-self-improving-agents",
+  "summary": "Autonomous Engineering 実践録 6/6｜この記事の時点: 2026年12月 いま考えていること・試していることを、途中経過のまま書いています。結果はこの時点のものです。 AIにコードを書かせるだけでなく、開発の失敗から学び、次の開発を改善してほしい。ただし、AIが自分の評価基準や承認条件を自由に書き換えられる仕組みは危険だ。 現時点で目指しているのは、改善案を自律的に作り、採用の判定は独立させる運用だ。 例えば、同じ理由でPRが何度も差し戻されるなら、指",
+  "date": "2026-12-26T00:30:20+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--VPWSvV4I--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%258C%25E8%2587%25AA%25E5%2588%2586%25E3%2581%259F%25E3%2581%25A1%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25E3%2582%2592%25E6%2594%25B9%25E5%2596%2584%25E3%2581%2599%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:autoenglab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ5NzEwMDdiMjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "小原正子、クリスマス“イブ”の意味に驚き「51年間知らなかった」 - au Webポータル",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tM3FQUi1relFFdm5CRkh1bGNZUGVlbGxzTnpZT01qUHdleGItRktldmR1bDJZaGkzODI2cXgyUGtRd1ZYNnJ1dm9KVWtuakRpbTFYaVBPWEMxV1RPWDNVbEJpdnUwSEtjVkY1VzZ3?oc=5",
+  "summary": "小原正子、クリスマス“イブ”の意味に驚き「51年間知らなかった」 au Webポータル",
+  "date": "2026-12-26T00:26:22+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "DESIGN.mdの現在地：トークンは思った以上に効く。ただし丸投げはできない",
+  "link": "https://zenn.dev/ait/articles/design-md-current-state",
+  "summary": "DESIGN.mdを置けば、AIがいい感じのHTMLとCSSを書いてくれる。そう期待して読み始めた方に向けて、先に結論と、DESIGN.mdのお手本を書きます。 前回の記事「DESIGN.mdを置くと、どこまで「いい感じ」になるのか — 74件を測って確かめた」では、DESIGN.mdというファイル形式を測りました。今回は、DESIGN.mdを読み込んでAIに画面を生成させ、できた画面の側から測りました。 トークン（色、書体、角丸、文字の大きさ）は、思った以上に効きました。描",
+  "date": "2026-12-26T00:24:16+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--yxLz8FSk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:DESIGN.md%25E3%2581%25AE%25E7%258F%25BE%25E5%259C%25A8%25E5%259C%25B0%25EF%25BC%259A%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E3%2581%25AF%25E6%2580%259D%25E3%2581%25A3%25E3%2581%259F%25E4%25BB%25A5%25E4%25B8%258A%25E3%2581%25AB%25E5%258A%25B9%25E3%2581%258F%25E3%2580%2582%25E3%2581%259F%25E3%2581%25A0%25E3%2581%2597%25E4%25B8%25B8%25E6%258A%2595%25E3%2581%2592%25E3%2581%25AF%25E3%2581%25A7%25E3%2581%258D%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:aito%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ZlNzFlNDU3YjMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "3/21発売｜Supreme × MM6 Maison Margiela 26SS Week4｜抽選/販売/定価情報 | スニーカーダンク - SNKRDUNK",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90dDhXelN3Q0tRYkQ5TXJxSTNtSG9wYUplMDQ1ZFN2LUdRM3hGVzdRX09BbDdQc2d0R1ExRGE5QjFhaFozMkg4SWRibVY?oc=5",
+  "summary": "3/21発売｜Supreme × MM6 Maison Margiela 26SS Week4｜抽選/販売/定価情報 | スニーカーダンク SNKRDUNK",
+  "date": "2026-12-26T00:11:25+00:00",
+  "image": "",
+  "source": "Googleニュース (ファッション)",
+  "lang": "ja",
+  "genre": "ファッション",
+  "rotate": true
+ },
+ {
+  "title": "AIを使うなら知っておきたい、トークンの基本",
+  "link": "https://zenn.dev/hyuunyackman/articles/tokens-basics",
+  "summary": "ChatGPTやClaudeなどのAIは、文章をトークンという単位で読み書きします。料金表やモデルの説明にも、トークンという言葉がよく出てきます。 AIを仕事や毎日の作業で使うのが当たり前になった今、身近なのに意外と知らないトークンが何者なのかを、あらためて見直してみます。今回はClaudeを例にしています。 トークンは、AIが文章を読み書きするときの単位です。何文字で1トークンになるかは、言葉によって変わります。 文章をトークンに区切る仕組みを、トークナイザーと呼びます。よ",
+  "date": "2026-12-26T00:00:06+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--Otx0hgfO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%2586%25E3%2581%25AA%25E3%2582%2589%25E7%259F%25A5%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258A%25E3%2581%258D%25E3%2581%259F%25E3%2581%2584%25E3%2580%2581%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E3%2581%25AE%25E5%259F%25BA%25E6%259C%25AC%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%258B%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25AF%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk4OWI5YjMwYWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "国内「ゼロパンダ」で１１か月…日中関係冷え込むも、上野動物園は再びの受け入れ態勢崩さず - Infoseek",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VY1dNNm9oY3B2OHhhNXA1dnQwR2w2Q2o3TndlVkhZWVlPZFgyMTlJVjUwZC01dHpKeVJrWWFhdGJVYjZMaVcwck4zM2ZsbnpSMFpxWmhNR1hIS01PYmEyajJDWnRESkdBMlVjcERFSdIBdEFVX3lxTFBoSkVBaXA5eDMzZC1ab2E0VTB5LWhCNElrWkpyaXlBTERLOEdveG9sXzlpMWZRUi1TbGVWNk5hQ2lsNGozUGNWWGxUcFhyUGhyWm1PSlFfY3dFd201Zmxib2dvNHE2NmxNMHo2MzlWMzFqV1R2?oc=5",
+  "summary": "国内「ゼロパンダ」で１１か月…日中関係冷え込むも、上野動物園は再びの受け入れ態勢崩さず Infoseek",
+  "date": "2026-12-26T00:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (動物・いきもの)",
+  "lang": "ja",
+  "genre": "動物・いきもの",
+  "rotate": true
+ },
+ {
+  "title": "主婦歴18年のママが「本気で買ってよかった！」無印良品2026ベストバイ4選。1枚38円の“黒い文房具”は、あらゆる場面で大活躍 - Infoseek",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxczR5NlBkMnVrZ1JkalRWSDd6bERRWTZlSFl5cFRYNkoyV3lXbDUyNTE2bWRsV0FnbnBadlBQR0hEMkRLX3pLb3lRUVNwbDgzem5meDhHSmxGRHZfeHdpdWpzX0NLd2tKSDlBRmNpajXSAXZBVV95cUxQeDN0YnZlNHMzZlNwM3dNSVJvemJudVhfMWxTdzN1SzMxTEdRZ3FxRE5ZelZIbUVLcVc1X3lXc2hjSFdiaEllUU1GZUV0SXMwR1EzTV90OHlkSzhZa2RLenhDOXZfT0U3SjFkVnhKaWtBS3Q2dmJ3?oc=5",
+  "summary": "主婦歴18年のママが「本気で買ってよかった！」無印良品2026ベストバイ4選。1枚38円の“黒い文房具”は、あらゆる場面で大活躍 Infoseek",
+  "date": "2026-12-25T23:45:19+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "画面をAIに任せる前に、閉じるものと止め方を決める ― Skydive発表で見えた「確認が入る操作」の線引き",
+  "link": "https://zenn.dev/ai_secretary/articles/dddd5ce19de0dd",
+  "summary": "送信や完全削除の前では、数秒止まって確認を促す。 OpenAIが12月14日に発表したSkydiveの話だ。macOS版ChatGPTで、画面全体のライブ映像を見ながら、アプリの切り替えやクリック、入力まで行う。途中で指示を変えることもできる。ただ、対象はProとBusiness Premiumで、Free・Go・Plusは対象外だ。Windowsは今後とされている。私自身はまだ使っていないので、これは使ってみた話ではない。公式の発表と報道を調査メモに残した範囲で書いている。",
+  "date": "2026-12-25T23:39:07+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--mbxDijPY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%2592AI%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E3%2580%2581%25E9%2596%2589%25E3%2581%2598%25E3%2582%258B%25E3%2582%2582%25E3%2581%25AE%25E3%2581%25A8%25E6%25AD%25A2%25E3%2582%2581%25E6%2596%25B9%25E3%2582%2592%25E6%25B1%25BA%25E3%2582%2581%25E3%2582%258B%2520%25E2%2580%2595%2520Skydive%25E7%2599%25BA%25E8%25A1%25A8%25E3%2581%25A7%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%25E3%2580%258C%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%258C%25E5%2585%25A5%25E3%2582%258B%25E6%2593%258D%25E4%25BD%259C%25E3%2580%258D%25E3%2581%25AE%25E7%25B7%259A%25E5%25BC%2595%25E3%2581%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E7%25A7%2598%25E6%259B%25B8%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcwNWRiOTM4YWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "date": "2026-12-25T23:25:29+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+  "source": "TechCrunch AI",
+  "lang": "en",
+  "genre": "AI",
+  "title_ja": "2026 年は AI の脱却が現実になった年でした",
+  "summary_ja": "激怒して辞めるのは忘れてください — AI 研究者たちは、開発が安全性を上回り、2027 年以降の超知能化に向けた競争を再構築する可能性のある規制への要求の高まりを加速させているという懸念から、ペースを上げて辞めています。"
+ },
+ {
+  "title": "画像9 / 22＞ちいさなジャガーの双子姉妹、一般公開スタート！静岡市立日本平動物園で昨年11月に誕生 - ウォーカープラス",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FN1J6cWtGNHdIMldQUzFoc0dRS21wOEpKWVVpYlVfT2d2bUJRMF9GeUJTdS1uUXZBaklmSmg1WFZmNmJTWV9Kak44SVB4ZTdoVmdXYlVpZklKcmEzNm1wM1FYc3lfTjFfNi1Zdzd3?oc=5",
+  "summary": "画像9 / 22＞ちいさなジャガーの双子姉妹、一般公開スタート！静岡市立日本平動物園で昨年11月に誕生 ウォーカープラス",
+  "date": "2026-12-25T23:02:52+00:00",
+  "image": "",
+  "source": "Googleニュース (動物・いきもの)",
+  "lang": "ja",
+  "genre": "動物・いきもの",
+  "rotate": true
+ },
+ {
+  "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+  "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+  "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+  "date": "2026-12-26T08:00:00+09:00",
+  "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news034.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "制作のコストと時間を測る | Spec-Driven Presentation Maker (SDPM) 実践 #16",
+  "link": "https://zenn.dev/aws_japan/articles/sdpm-practice-16",
+  "summary": "Spec-Driven Presentation Maker (SDPM) 開発チームの岡本です。 Spec-Driven Presentation Maker は、「何を伝えるか」を先に設計し、スライドの構築を AI に委ねるオープンソースのサンプル実装です。仕様駆動アプローチの詳細はAWS Blogをご覧ください。 この記事は、SDPM の機能を使い方のテーマごとに 1 本ずつ紹介する連載「Spec-Driven Presentation Maker (SDPM) 実践」",
+  "date": "2026-12-25T23:00:00+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--rDvsKs2f--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2588%25B6%25E4%25BD%259C%25E3%2581%25AE%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A8%25E6%2599%2582%25E9%2596%2593%25E3%2582%2592%25E6%25B8%25AC%25E3%2582%258B%2520%257C%2520Spec-Driven%2520Presentation%2520Maker%2520%2528SDPM%2529%2520%25E5%25AE%259F%25E8%25B7%25B5%2520%252316%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Shintaro%2520Okamoto%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBiZWZkNDI0ZWIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Claude Code の rm を止めるフックが、git commit まで止めていませんか",
+  "link": "https://zenn.dev/uzunaru/articles/claude-code-rm-hook-git-commit",
+  "summary": "結論：見るのは「rm という文字があるか」ではなく、「実行するコマンドの先頭が rm か」です。 この記事で分かることは、3つです。 文字の一致で止めると、何が起きるか 54行の、動くフック 入れた後に、必ずやる確認 ファイルだけ欲しい人は、GitHub に置いてあります（無料、MIT ライセンス）： 対象は、Claude Code を使っていて、AI にファイルを消されるのが心配な人です。Python が少し読めれば進めます。 最初に思いつくのは、この判定です。 これは、次",
+  "date": "2026-12-25T22:59:48+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--pMmErBZ0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%2520rm%2520%25E3%2582%2592%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E3%2583%2595%25E3%2583%2583%25E3%2582%25AF%25E3%2581%258C%25E3%2580%2581git%2520commit%2520%25E3%2581%25BE%25E3%2581%25A7%25E6%25AD%25A2%25E3%2582%2581%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25BE%25E3%2581%259B%25E3%2582%2593%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:uzu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkUxMUdPQ0dnbWlTUWNsdU92THNkcUhGa2M0VXRjYXk3ZFBSVk1GZDBITmNHSHVYbFI9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "第十二弾 Bee Admin 開発記録 （完結編）",
+  "link": "https://zenn.dev/narasuzume/articles/738648389c01f2",
+  "summary": "AIを作るのではなく、AIを使う組織を作る AIの進化によって、個人の制作能力は飛躍的に向上しました。 しかし、個人の能力が向上することと、組織全体の活動能力が向上することは別の問題です。 AIに長けた一人の作業者に仕事が集中するのであれば、組織としての課題は解決されていません。 Bee Adminの開発目的は、個人が得たAIの恩恵を、組織全体の活動能力の向上につなげることにあります。 三階層のPDCA Bee Adminでは、共同制作における改善活動を、三つの階層に分けて考",
+  "date": "2026-12-25T22:59:39+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--Rf2QxuZg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25AC%25AC%25E5%258D%2581%25E4%25BA%258C%25E5%25BC%25BE%25E3%2580%2580Bee%2520Admin%2520%25E9%2596%258B%25E7%2599%25BA%25E8%25A8%2598%25E9%258C%25B2%2520%25EF%25BC%2588%25E5%25AE%258C%25E7%25B5%2590%25E7%25B7%25A8%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25A5%2588%25E8%2589%25AF%25E3%2581%2599%25E3%2581%259A%25E3%2582%2581%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXFsRTBpazdvM3NPd2tjVlZScU9QS1Y1b2NnTVRWeTdIZmRtejBZUlZvOS1vRFl0TT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "Levi's®、Carhartt WIP、Nike...2025年にリリースされた「sacai」のコラボアパレル＆スニーカーを一挙紹介 - SNKRDUNK",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SRjI3dTFTclFDdm9ER2hFSmk3UnM3dHhiTUctS0tyY2x3NFlnZEJTVVd2U1J5ZVhIcFlhZ28zUkx2eC1tenc5eVBicEk?oc=5",
+  "summary": "Levi's®、Carhartt WIP、Nike...2025年にリリースされた「sacai」のコラボアパレル＆スニーカーを一挙紹介 SNKRDUNK",
+  "date": "2026-12-25T22:50:15+00:00",
+  "image": "",
+  "source": "Googleニュース (ファッション)",
+  "lang": "ja",
+  "genre": "ファッション",
+  "rotate": true
+ },
+ {
+  "title": "確定事実（補助輪）を剥がしたら何が割れたか ── 主要10モデル・1,380コール対照で見えた「牌理断層」とV字崩壊",
+  "link": "https://zenn.dev/sinonomelab202/articles/0db6bbb490f9b4",
+  "summary": "※麻雀のルールを知らなくても読める構成です。 本稿は、第6弾で設計した「4ブロック評価基準」を OpenAI・Anthropic・Google・Mistral の主要10モデルへ実際に投入し、「計算エンジンの確定事実（補助輪）を渡した条件（alpha）」と「生盤面だけで考えさせた条件（beta）」を計1,380コールで完全対照した実測レポートです。 第6弾では、単一の勝率や正解率を捨てて「正気の床（層1）」「条件一貫性（層2）」「設計思想の座標（層3）」「実運用と小標本規約（",
+  "date": "2026-12-25T22:45:11+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--Uv_yc-tO--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25A2%25BA%25E5%25AE%259A%25E4%25BA%258B%25E5%25AE%259F%25EF%25BC%2588%25E8%25A3%259C%25E5%258A%25A9%25E8%25BC%25AA%25EF%25BC%2589%25E3%2582%2592%25E5%2589%25A5%25E3%2581%258C%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E4%25BD%2595%25E3%2581%258C%25E5%2589%25B2%25E3%2582%258C%25E3%2581%259F%25E3%2581%258B%2520%25E2%2594%2580%25E2%2594%2580%2520%25E4%25B8%25BB%25E8%25A6%258110%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2583%25BB1%252C380%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25AB%25E5%25AF%25BE%25E7%2585%25A7%25E3%2581%25A7%25E8%25A6%258B%25E3%2581%2588%25E3%2581%259F%25E3%2580%258C%25E7%2589%258C%25E7%2590%2586%25E6%2596%25AD%25E5%25B1%25A4%25E3%2580%258D%25E3%2581%25A8V%25E5%25AD%2597%25E5%25B4%25A9%25E5%25A3%258A%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%259D%25B1%25E9%259B%25B2%25E7%25A0%2594%25E7%25A9%25B6%25E6%2589%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc4NmI4MGViYzMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "画像2 / 15＞スヌーピーデザインUT新作！ユニクロ×PEANUTSのメンズ向けスウェットUTが9月上旬発売 - ウォーカープラス",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DcFhFU1FHNl9Td2V0ZzU2UjJoZk96a3RFOUNJQUkzTHdNOGlIbjlvS3BDb2tpQ21KOWJMdjRCb0lZaU84alhGVWhEYWVOSHg5VTBENDRFV20tR2F0M0wwb1kzeUxGMl9Bb21ocFd3?oc=5",
+  "summary": "画像2 / 15＞スヌーピーデザインUT新作！ユニクロ×PEANUTSのメンズ向けスウェットUTが9月上旬発売 ウォーカープラス",
+  "date": "2026-12-25T22:40:22+00:00",
+  "image": "",
+  "source": "Googleニュース (ファッション)",
+  "lang": "ja",
+  "genre": "ファッション",
+  "rotate": true
+ },
+ {
+  "title": "【Supreme 26FW Week10】ティンバーランドとのコラボアイテムが今週発売！コレクションの全貌と歴代アーカイブも併せてチェックしよう - SNKRDUNK",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QX2YtRjdaTE1GT0Nld05Td2xiMmFJV1NpQ1FYaUdLRzNINWtINUg4aE9melg0cGZVeVJQclRhU0daQlQtbDhMeFZwcHg?oc=5",
+  "summary": "【Supreme 26FW Week10】ティンバーランドとのコラボアイテムが今週発売！コレクションの全貌と歴代アーカイブも併せてチェックしよう SNKRDUNK",
+  "date": "2026-12-25T22:06:20+00:00",
+  "image": "",
+  "source": "Googleニュース (ファッション)",
+  "lang": "ja",
+  "genre": "ファッション",
+  "rotate": true
+ },
+ {
+  "title": "【注目】神戸市が共働き子育てしやすい街 全国1位【神戸市北区】兵庫県議会議員 大塚公彦 - 選挙ドットコム",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Dek1CaGF4RXNabWxfU1ZCb0d4NHJCblcwSXQ3Ni1fOE5fbU5LdG1mdENqYzZSRnQ1UVJ6Z2RobWdYd2YwQnlqYnd3bzZuakRneGVzZnF6b29CZGR1LUpN?oc=5",
+  "summary": "【注目】神戸市が共働き子育てしやすい街 全国1位【神戸市北区】兵庫県議会議員 大塚公彦 選挙ドットコム",
+  "date": "2026-12-25T22:03:55+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+  "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+  "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+  "date": "2026-12-26T07:00:00+09:00",
+  "image": "https://image.itmedia.co.jp/business/articles/2612/26/cover_news007.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "わずか37.5グラムのコガタペンギン、真っ白でふわふわのゴマフアザラシ、大きな耳のオカピ…2026年生まれの赤ちゃん動物12選 - ABEMA TIMES",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ua2x5SkpLNDIyMTFwN3BxMUVjUmw0aGVHSmFEU21uM3B4TUJ6VGo0WmxPZzRJSGY1Ri0zbDdpNGlNMU1YMzVYTFN6NlpuYzZpbWYzcA?oc=5",
+  "summary": "わずか37.5グラムのコガタペンギン、真っ白でふわふわのゴマフアザラシ、大きな耳のオカピ…2026年生まれの赤ちゃん動物12選 ABEMA TIMES",
+  "date": "2026-12-25T22:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (動物・いきもの)",
+  "lang": "ja",
+  "genre": "動物・いきもの",
+  "rotate": true
+ },
+ {
+  "title": "Google Cloud公式Antigravity 3層メモリ記事に震えた：個人開発で辿り着いた「壊れないAI協働設計」が同じだった話",
+  "link": "https://zenn.dev/nexdoor_works/articles/antigravity-3tier-memory-nexdoor-field-report",
+  "summary": "2026年12月24日、Google Cloud Japan Advent Calendar 2026（24日目）に公開された記事を読み、思わず画面の前で手が止まりました。 AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計 「セッションをまたぐと暗黙知が消える」「ルールを1ファイルに追記し続けるとコンテキスト劣化（Context Rot）が起きる」「だから読取専用の正本・Append-Only",
+  "date": "2026-12-25T21:59:12+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--W_o6xd2A--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%2520Cloud%25E5%2585%25AC%25E5%25BC%258FAntigravity%25203%25E5%25B1%25A4%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%25E8%25A8%2598%25E4%25BA%258B%25E3%2581%25AB%25E9%259C%2587%25E3%2581%2588%25E3%2581%259F%25EF%25BC%259A%25E5%2580%258B%25E4%25BA%25BA%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25A7%25E8%25BE%25BF%25E3%2582%258A%25E7%259D%2580%25E3%2581%2584%25E3%2581%259F%25E3%2580%258C%25E5%25A3%258A%25E3%2582%258C%25E3%2581%25AA%25E3%2581%2584AI%25E5%258D%2594%25E5%2583%258D...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:NEXDOOR%2520Works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q2ZjkzZTUxMWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "AI開発環境42選を分類したら、最多はIDEでもCLIでもなくADEだった",
+  "link": "https://zenn.dev/charge0315/articles/ai-dev-environment-42-ade",
+  "summary": "AI主導の開発環境42件を分類したところ、最多はIDEでもCLIでもなく、ADE（Agentic Development Environment）の13件でした。全体の31%です。エディタの中で1体のエージェントと対話する形から、複数のエージェントを並行して動かし、人間は差分レビューと承認に回る形へ、道具の中心が移っています。 確認日は2026年12月20日です。料金や対応環境は変わるため、導入前に各公式サイトで確認してください。 種別の意味は次のとおりです。 IDE：コード",
+  "date": "2026-12-25T21:18:43+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--qyj1P_M4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%258342%25E9%2581%25B8%25E3%2582%2592%25E5%2588%2586%25E9%25A1%259E%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%259C%2580%25E5%25A4%259A%25E3%2581%25AFIDE%25E3%2581%25A7%25E3%2582%2582CLI%25E3%2581%25A7%25E3%2582%2582%25E3%2581%25AA%25E3%2581%258FADE%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%2585%25AB%25E5%2592%25AB%25E7%2583%258F%25EF%25BC%2588%25E3%2582%2584%25E3%2581%259F%25E3%2581%258C%25E3%2582%2589%25E3%2581%2599%25EF%25BC%2589%25EF%25BD%259C%25E3%2582%2584%25E3%2581%259F%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M3MTMxZmU5MmMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "枚方市駅のまわりで2026年にできたお店一覧・サロン・ジム・ショップなど編【ひらつーまとめ】 - 枚方つーしん",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcUlkeTJtTmlFTDRmaUFSMDh0QjdpNjNIQlBTMTV1R05oN1Z4c2dUZGxtSXhfSlFqaWRZaWQ2LTVfSlBjWUVXRDk5SUJRTXRsLXhUaTF4clhSdmNnbzRTMVZLeGd6bTZfdTBlNkpISkVCX2xf?oc=5",
+  "summary": "枚方市駅のまわりで2026年にできたお店一覧・サロン・ジム・ショップなど編【ひらつーまとめ】 枚方つーしん",
+  "date": "2026-12-25T21:00:00+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "APIキー管理なしで30以上の動画・音声モデルを横断するローカル編集ワークフロー（OpenMontage Studio V2）",
+  "link": "https://zenn.dev/openmontage/articles/3b3b501d2d0dd5",
+  "summary": "AI動画制作を実務や個人制作で回そうとすると、すぐに2つの壁にぶつかります。 モデルごとのサブスク・APIキー管理が煩雑になる（Seedance、Kling、Veo、画像生成、TTSそれぞれに別アカウントと別残高が必要） 字幕の修正やカット調整のたびに再生成コストがかかる これらを解消するために、GitHubで9万スター以上を獲得したオープンソースプロジェクト「OpenMontage」のデスクトップ版 OpenMontage Studio V2 (0.4.1) では、「生成だ",
+  "date": "2026-12-25T20:21:16+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--OJfBw_9Q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:API%25E3%2582%25AD%25E3%2583%25BC%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25AA%25E3%2581%2597%25E3%2581%25A730%25E4%25BB%25A5%25E4%25B8%258A%25E3%2581%25AE%25E5%258B%2595%25E7%2594%25BB%25E3%2583%25BB%25E9%259F%25B3%25E5%25A3%25B0%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2582%2592%25E6%25A8%25AA%25E6%2596%25AD%25E3%2581%2599%25E3%2582%258B%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%25E7%25B7%25A8%25E9%259B%2586%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25BC%25EF%25BC%2588OpenMontage%2520Stud...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:OpenMontage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvby5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "証明は通った。0を返すミキサーで ── Anthropic の Rattle で契約の穴を18回のビルドで測る",
+  "link": "https://zenn.dev/ryok/articles/rattle-weak-contract-mutation",
+  "summary": "Anthropic が公開した Rattle は、関数に「何を受け取り、何を返すか」の約束（契約。requires と ensures で書く）を付けると、その約束が守られていることを証明する言語だ。証明は実行ファイルの機械語までつながる（anthropics/rattle。研究プレビューで、保守はされない）。 この記事では、16bit の音声を2本足すミキサー関数 mix(a, b) を題材に、契約の強さを測った。契約を3通り、本体（関数の中身）を6通り用意し、組み合わせて",
+  "date": "2026-12-25T20:04:44+00:00",
+  "image": "https://res.cloudinary.com/zenn/image/upload/s--Qfueg_WN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A8%25BC%25E6%2598%258E%25E3%2581%25AF%25E9%2580%259A%25E3%2581%25A3%25E3%2581%259F%25E3%2580%25820%25E3%2582%2592%25E8%25BF%2594%25E3%2581%2599%25E3%2583%259F%25E3%2582%25AD%25E3%2582%25B5%25E3%2583%25BC%25E3%2581%25A7%2520%25E2%2594%2580%25E2%2594%2580%2520Anthropic%2520%25E3%2581%25AE%2520Rattle%2520%25E3%2581%25A7%25E5%25A5%2591%25E7%25B4%2584%25E3%2581%25AE%25E7%25A9%25B4%25E3%2582%259218%25E5%259B%259E%25E3%2581%25AE%25E3%2583%2593%25E3%2583%25AB%25E3%2583%2589%25E3%2581%25A7%25E6%25B8%25AC%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ryok%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc3MjU0NDY4YzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+  "source": "Zenn (AI)",
+  "lang": "ja",
+  "genre": "AI"
+ },
+ {
+  "title": "教育訓練省は、ミーイェン村におけるOneSkyプロジェクトの視察および監視を行っている。 - Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzA1OEg2ZEVoUUdKU2JWV2daQVpHTTI5a1pyRUJ2SjFmVXdPYng1akVOUEE2aVVpcXI0ck5XN3ZwTWYtUkJpeDhMSEY3U3VQdUhHcnZqRkxCR0VKWUlTYVdGTTVNcHhldFNWTXVlRWJ6ZTdFY2tEaUR6VDJzTjNRSW1Ia0k5clp5QVFTX0RDR284RkR0ekUwag?oc=5",
+  "summary": "教育訓練省は、ミーイェン村におけるOneSkyプロジェクトの視察および監視を行っている。 Vietnam.vn",
+  "date": "2026-12-25T18:20:23+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "ポケモンがつないだ、スポーツとの新しい出会い。「ポケモンとアスリートのわざ展」に約3万人が来場！ - ニコニコニュース",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpYTU5LTJ3UlVEdFZZT252UHBCcWE5Q3oydGlzZGRJODR5ckM2U3h4QUk2OUtpYmN3WUVYTFp4eV83b25LUTBVd3ZYVkZORzRkc0h0MnJFVloyb1EyUXpRay1kMFg2R19iUHBMMjFyYw?oc=5",
+  "summary": "ポケモンがつないだ、スポーツとの新しい出会い。「ポケモンとアスリートのわざ展」に約3万人が来場！ ニコニコニュース",
+  "date": "2026-12-25T17:30:25+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "学習を進めて集める「ごほうびシール」に、空に浮かぶ島を描いた新しい台紙が登場 - ニコニコニュース",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05N1Noa0ZaVlc2MWxpVTd4UlZaakczdW5kbGMyTlFjMlhuWWhZbW9tS1IzV1h2QUtBVTlPd3RtdG1RMVBxTTR2N2pId0FKTWtSNnp5OVFONXl5ZEVra29fbUZMOEczaUFLVjFRcjcxYmR5eTJiNnc?oc=5",
+  "summary": "学習を進めて集める「ごほうびシール」に、空に浮かぶ島を描いた新しい台紙が登場 ニコニコニュース",
+  "date": "2026-12-25T17:30:21+00:00",
+  "image": "",
+  "source": "Googleニュース (教育・習い事)",
+  "lang": "ja",
+  "genre": "教育・習い事"
+ },
+ {
+  "title": "愛知の小中生の体力は全国下回る - 東日新聞",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56TDRUaFBZX3hJNm1jRFVmQUwwcnpzYllQOTZWamVOQzQ4T3Nhd3BjR1pabDVUQ2RnU0FnelVhR05sMHJsMG5JZU9xdXZVMXZ3cUhuVWxza2ZLOEh2dVE?oc=5",
+  "summary": "愛知の小中生の体力は全国下回る 東日新聞",
+  "date": "2026-12-25T15:02:47+00:00",
+  "image": "",
+  "source": "Googleニュース (子どもスポーツ)",
+  "lang": "ja",
+  "genre": "子どもスポーツ"
+ },
+ {
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co",
+  "date": "2026-12-25T07:00:00-05:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "source": "The Verge AI",
+  "lang": "en",
+  "genre": "AI",
+  "title_ja": "ジェンセン・ファンと創始者神話の暗い側面",
+  "summary_ja": "ジェンセン・フアン氏をNVIDIAの責任者に戻すというのは明らかに悪いアイデアだったので、誰かがそれを主張するのは面白かったし、取締役会が実際にそれを実行したことに驚いた。しかし、黄自身はそれを望んでいました - 協力する意欲についての彼の投稿"
+ },
+ {
+  "title": "Tiny trackers are unlocking the lives of insects",
+  "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+  "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels,",
+  "date": "2026-12-25T10:00:00+00:00",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "genre": "AI",
+  "title_ja": "小さなトラッカーが昆虫の生態を解き明かす",
+  "summary_ja": "ジャレット・ダニエルズさんは携帯電話のアプリで、フロリダ中央部から北に向かう小さな青い点の列を確認した。それらはゲインズビル付近から始まり、アトランタ付近、テネシー州東部、そして最後にオハイオ州南東部に再び出現しました。ダニエルズ、"
+ },
+ {
+  "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+  "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+  "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。",
+  "date": "2026-12-25T12:00:00+09:00",
+  "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news027.jpg",
+  "source": "ITmedia AI+",
+  "lang": "ja",
+  "genre": "AI"
+ }
+]
